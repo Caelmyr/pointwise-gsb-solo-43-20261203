@@ -1,0 +1,121 @@
+{
+  "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+  "base": "http://127.0.0.1:18946",
+  "records": [
+    {
+      "id": "907e7dc3ec884082bb81082617060e7c",
+      "kind": "clearance",
+      "title": "工卡43-19 采用-下圈z12紧档 s-1.10 t0 卡尺±0.3%",
+      "summary_state": "fits",
+      "record_file": "work/out/audit_records/clearance-907e7dc3-工卡43-19-采用-下圈z12紧档-s-1-10-t0-卡尺-0-3.json",
+      "parameters": {
+        "lower": 11.9,
+        "upper": 12.1,
+        "count": 3,
+        "center_x": 0.0,
+        "center_y": 0.0,
+        "bore": 27.9,
+        "minimum_gap": 0.18
+      },
+      "expectation": "lower tight adopted: center encodes s=-1.10,t=0 -> cx=Xc-s-t(z-22)=0"
+    },
+    {
+      "id": "d5094d58b9604e86a2c719d3d91cad9b",
+      "kind": "clearance",
+      "title": "工卡43-19 采用-上圈z33开档让行 s-1.10 t0",
+      "summary_state": "fits",
+      "record_file": "work/out/audit_records/clearance-d5094d58-工卡43-19-采用-上圈z33开档让行-s-1-10-t0.json",
+      "parameters": {
+        "lower": 32.9,
+        "upper": 33.1,
+        "count": 3,
+        "center_x": 2.25,
+        "center_y": 0.0,
+        "bore": 47.4,
+        "minimum_gap": 0.18
+      },
+      "expectation": "upper open adopted: cx=1.15-(-1.10)=2.25"
+    },
+    {
+      "id": "0a7e3e0801474e3da3d2797607a5c385",
+      "kind": "clearance",
+      "title": "工卡43-19 两紧不可行证据-下圈z12紧档 共享最优s0.105t0.015",
+      "summary_state": "interference",
+      "record_file": "work/out/audit_records/clearance-0a7e3e08-工卡43-19-两紧不可行证据-下圈z12紧档-共享最优s0-105t0-015.json",
+      "parameters": {
+        "lower": 11.9,
+        "upper": 12.1,
+        "count": 3,
+        "center_x": -1.055,
+        "center_y": 0.0,
+        "bore": 27.9,
+        "minimum_gap": 0.18
+      },
+      "expectation": "tight/tight grid-best shared point lower side -> interference"
+    },
+    {
+      "id": "05275105acf64a5c897a1df043849ddd",
+      "kind": "clearance",
+      "title": "工卡43-19 两紧不可行证据-上圈z33紧档 共享最优s0.105t0.015",
+      "summary_state": "interference",
+      "record_file": "work/out/audit_records/clearance-05275105-工卡43-19-两紧不可行证据-上圈z33紧档-共享最优s0-105t0-015.json",
+      "parameters": {
+        "lower": 32.9,
+        "upper": 33.1,
+        "count": 3,
+        "center_x": 0.88,
+        "center_y": 0.0,
+        "bore": 40.58,
+        "minimum_gap": 0.18
+      },
+      "expectation": "tight/tight grid-best shared point upper side -> interference"
+    },
+    {
+      "id": "446c9754830c415590b97de0b85e92c6",
+      "kind": "clearance",
+      "title": "工卡43-19 备选保上端-上圈z33紧档 s+1.15 t0",
+      "summary_state": "fits",
+      "record_file": "work/out/audit_records/clearance-446c9754-工卡43-19-备选保上端-上圈z33紧档-s-1-15-t0.json",
+      "parameters": {
+        "lower": 32.9,
+        "upper": 33.1,
+        "count": 3,
+        "center_x": 0.0,
+        "center_y": 0.0,
+        "bore": 40.58,
+        "minimum_gap": 0.18
+      },
+      "expectation": "alternative upper-tight clean centering -> fits ~0.261"
+    },
+    {
+      "id": "dd20d169c022429bacd6152e1a5ec8cf",
+      "kind": "clearance",
+      "title": "工卡43-19 备选保上端-下圈z12开档 s+1.15 t0",
+      "summary_state": "fits",
+      "record_file": "work/out/audit_records/clearance-dd20d169-工卡43-19-备选保上端-下圈z12开档-s-1-15-t0.json",
+      "parameters": {
+        "lower": 11.9,
+        "upper": 12.1,
+        "count": 3,
+        "center_x": -2.25,
+        "center_y": 0.0,
+        "bore": 32.4,
+        "minimum_gap": 0.18
+      },
+      "expectation": "alternative lower-open -> fits ~0.486"
+    },
+    {
+      "id": "2346bd6859ad432191a377d5380b5a97",
+      "kind": "round",
+      "title": "工卡43-19 原项目普通截面圆拟合 z22方向0 照常复核",
+      "summary_state": "measured",
+      "record_file": "work/out/audit_records/round-2346bd68-工卡43-19-原项目普通截面圆拟合-z22方向0-照常复核.json",
+      "parameters": {
+        "z": 22.0,
+        "datum_x": 0.0,
+        "datum_y": 0.0
+      },
+      "expectation": "ordinary round-fit check remains usable on original project"
+    }
+  ]
+}

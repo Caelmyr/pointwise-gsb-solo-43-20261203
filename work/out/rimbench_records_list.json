@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "id": "2346bd6859ad432191a377d5380b5a97",
+      "kind": "round",
+      "kind_label": "截面圆拟合",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "measured",
+      "title": "工卡43-19 原项目普通截面圆拟合 z22方向0 照常复核",
+      "when": "2026-12-03T09:31:13.009+00:00"
+    },
+    {
+      "id": "dd20d169c022429bacd6152e1a5ec8cf",
+      "kind": "clearance",
+      "kind_label": "套环包络",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "fits",
+      "title": "工卡43-19 备选保上端-下圈z12开档 s+1.15 t0",
+      "when": "2026-12-03T09:31:12.986+00:00"
+    },
+    {
+      "id": "446c9754830c415590b97de0b85e92c6",
+      "kind": "clearance",
+      "kind_label": "套环包络",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "fits",
+      "title": "工卡43-19 备选保上端-上圈z33紧档 s+1.15 t0",
+      "when": "2026-12-03T09:31:12.955+00:00"
+    },
+    {
+      "id": "05275105acf64a5c897a1df043849ddd",
+      "kind": "clearance",
+      "kind_label": "套环包络",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "interference",
+      "title": "工卡43-19 两紧不可行证据-上圈z33紧档 共享最优s0.105t0.015",
+      "when": "2026-12-03T09:31:12.923+00:00"
+    },
+    {
+      "id": "0a7e3e0801474e3da3d2797607a5c385",
+      "kind": "clearance",
+      "kind_label": "套环包络",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "interference",
+      "title": "工卡43-19 两紧不可行证据-下圈z12紧档 共享最优s0.105t0.015",
+      "when": "2026-12-03T09:31:12.889+00:00"
+    },
+    {
+      "id": "d5094d58b9604e86a2c719d3d91cad9b",
+      "kind": "clearance",
+      "kind_label": "套环包络",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "fits",
+      "title": "工卡43-19 采用-上圈z33开档让行 s-1.10 t0",
+      "when": "2026-12-03T09:31:12.850+00:00"
+    },
+    {
+      "id": "907e7dc3ec884082bb81082617060e7c",
+      "kind": "clearance",
+      "kind_label": "套环包络",
+      "method": "rimbench-inspection-1",
+      "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "project_title": "复检对照 · 90° 渐变无缺测",
+      "revision": 4,
+      "revision_status": {
+        "current": 4,
+        "recorded": 4,
+        "state": "current-revision"
+      },
+      "state": "fits",
+      "title": "工卡43-19 采用-下圈z12紧档 s-1.10 t0 卡尺±0.3%",
+      "when": "2026-12-03T09:31:12.819+00:00"
+    }
+  ],
+  "revision": 4
+}

@@ -1,0 +1,950 @@
+{
+  "protocol": "rimbench-collar-envelope-decision-v1",
+  "source_project_zip": "fixtures/collar-materials/taper-caliper-project.zip",
+  "source_project_id_runtime": "6f91226aa986411bbf487bed996ab80b",
+  "source_project_title": "复检对照 · 90° 渐变无缺测",
+  "source_project_revision_imported": 0,
+  "calibration_original": {
+    "top_x": 258.0,
+    "top_y": 50.0,
+    "bottom_x": 263.0,
+    "bottom_y": 313.0,
+    "scale_px": 110.0,
+    "scale_mm": 20.0,
+    "ruler_uncertainty": 0.028
+  },
+  "card": {
+    "z_pivot": 22.0,
+    "scale_error": 0.003,
+    "min_margin_mm": 0.18,
+    "shift_range": [
+      -3.0,
+      3.0
+    ],
+    "tilt_range": [
+      -0.015,
+      0.015
+    ],
+    "rings": {
+      "lower": {
+        "label": "下圈",
+        "z": 12.0,
+        "xc": -1.1,
+        "yc": 0.0,
+        "tight_r": 13.95,
+        "open_r": 16.2,
+        "tight_bore": 27.9,
+        "open_bore": 32.4
+      },
+      "upper": {
+        "label": "上圈",
+        "z": 33.0,
+        "xc": 1.15,
+        "yc": 0.0,
+        "tight_r": 20.29,
+        "open_r": 23.7,
+        "tight_bore": 40.58,
+        "open_bore": 47.4
+      }
+    }
+  },
+  "sections": {
+    "lower": {
+      "z": 12.0,
+      "state": "measured",
+      "usable_views": 11,
+      "angle_coverage_gap_deg": 22.5,
+      "metrics": {
+        "width": 26.161345600000004,
+        "max_feret": 26.77054390269825,
+        "min_feret": 26.130455599999998,
+        "equivalent_diameter": 26.346220462774927,
+        "area": 545.1631906528004,
+        "roundness": 0.9869890875952925
+      },
+      "outer_polygon": [
+        [
+          11.1053028,
+          7.6539351
+        ],
+        [
+          7.597928,
+          11.1613099
+        ],
+        [
+          2.6735003,
+          13.2010746
+        ],
+        [
+          -2.8402501,
+          13.2010746
+        ],
+        [
+          -7.3925477,
+          11.3154512
+        ],
+        [
+          -11.1651883,
+          7.5428107
+        ],
+        [
+          -13.271117,
+          2.458649
+        ],
+        [
+          -13.271117,
+          -2.5385346
+        ],
+        [
+          -11.2627586,
+          -7.3871408
+        ],
+        [
+          -7.3860704,
+          -11.263829
+        ],
+        [
+          -2.5881803,
+          -13.2511801
+        ],
+        [
+          2.8961725,
+          -13.2511801
+        ],
+        [
+          7.2557577,
+          -11.4453808
+        ],
+        [
+          11.2219838,
+          -7.4791547
+        ],
+        [
+          13.1811376,
+          -2.7493389
+        ],
+        [
+          13.1811376,
+          2.6424265
+        ]
+      ],
+      "nominal_polygon": [
+        [
+          10.9819924,
+          7.5715417
+        ],
+        [
+          7.5155346,
+          11.0379995
+        ],
+        [
+          2.6445676,
+          13.0556201
+        ],
+        [
+          -2.8113174,
+          13.0556201
+        ],
+        [
+          -7.3101544,
+          11.1921408
+        ],
+        [
+          -11.0418779,
+          7.4604173
+        ],
+        [
+          -13.1256625,
+          2.4297163
+        ],
+        [
+          -13.1256625,
+          -2.5096019
+        ],
+        [
+          -11.1394482,
+          -7.3047474
+        ],
+        [
+          -7.303677,
+          -11.1405186
+        ],
+        [
+          -2.5592476,
+          -13.1057256
+        ],
+        [
+          2.8672398,
+          -13.1057256
+        ],
+        [
+          7.1733643,
+          -11.3220704
+        ],
+        [
+          11.0986734,
+          -7.3967613
+        ],
+        [
+          13.0356831,
+          -2.7204062
+        ],
+        [
+          13.0356831,
+          2.6134938
+        ]
+      ]
+    },
+    "upper": {
+      "z": 33.0,
+      "state": "measured",
+      "usable_views": 11,
+      "angle_coverage_gap_deg": 22.5,
+      "metrics": {
+        "width": 38.878666399999986,
+        "max_feret": 39.550467909395216,
+        "min_feret": 38.6702928,
+        "equivalent_diameter": 39.01148711831657,
+        "area": 1195.2944231708875,
+        "roundness": 0.986992280480825
+      },
+      "outer_polygon": [
+        [
+          16.5753916,
+          10.9701742
+        ],
+        [
+          10.9634978,
+          16.5820679
+        ],
+        [
+          3.6881334,
+          19.5956225
+        ],
+        [
+          -3.6374628,
+          19.5956225
+        ],
+        [
+          -11.3504615,
+          16.4007939
+        ],
+        [
+          -16.4915678,
+          11.2596875
+        ],
+        [
+          -19.5938899,
+          3.7700194
+        ],
+        [
+          -19.5938899,
+          -3.5897469
+        ],
+        [
+          -16.4769535,
+          -11.1146971
+        ],
+        [
+          -11.1707041,
+          -16.4209465
+        ],
+        [
+          -3.5586729,
+          -19.573953
+        ],
+        [
+          3.6791079,
+          -19.573953
+        ],
+        [
+          11.173014,
+          -16.4698755
+        ],
+        [
+          16.3791014,
+          -11.2637882
+        ],
+        [
+          19.5756855,
+          -3.5465513
+        ],
+        [
+          19.5756855,
+          3.7268238
+        ]
+      ],
+      "nominal_polygon": [
+        [
+          16.4520812,
+          10.8877808
+        ],
+        [
+          10.8811045,
+          16.4587575
+        ],
+        [
+          3.6592007,
+          19.450168
+        ],
+        [
+          -3.6085301,
+          19.450168
+        ],
+        [
+          -11.2680681,
+          16.2774835
+        ],
+        [
+          -16.3682574,
+          11.1772941
+        ],
+        [
+          -19.4484354,
+          3.7410867
+        ],
+        [
+          -19.4484354,
+          -3.5608142
+        ],
+        [
+          -16.3536431,
+          -11.0323037
+        ],
+        [
+          -11.0883108,
+          -16.2976361
+        ],
+        [
+          -3.5297402,
+          -19.4284985
+        ],
+        [
+          3.6501752,
+          -19.4284985
+        ],
+        [
+          11.0906206,
+          -16.3465651
+        ],
+        [
+          16.255791,
+          -11.1813948
+        ],
+        [
+          19.430231,
+          -3.5176186
+        ],
+        [
+          19.430231,
+          3.6978911
+        ]
+      ]
+    }
+  },
+  "combos": {
+    "lower-tight__upper-tight": {
+      "grid_best_worst_margin_mm": -0.58958,
+      "at": {
+        "s": 0.105,
+        "t": 0.015,
+        "lower_margin": -0.58958,
+        "upper_margin": -0.58796
+      },
+      "both_meet_018_at_best": false
+    },
+    "lower-tight__upper-open": {
+      "grid_best_worst_margin_mm": 0.35455,
+      "at": {
+        "s": -1.2925,
+        "t": -0.0149,
+        "lower_margin": 0.35455,
+        "upper_margin": 1.12203
+      },
+      "both_meet_018_at_best": true
+    },
+    "lower-open__upper-tight": {
+      "grid_best_worst_margin_mm": 0.2803,
+      "at": {
+        "s": 1.25,
+        "t": -0.007,
+        "lower_margin": 0.31809,
+        "upper_margin": 0.2803
+      },
+      "both_meet_018_at_best": true
+    },
+    "lower-open__upper-open": {
+      "grid_best_worst_margin_mm": 2.23926,
+      "at": {
+        "s": -0.485,
+        "t": 0.015,
+        "lower_margin": 2.23926,
+        "upper_margin": 2.24154
+      },
+      "both_meet_018_at_best": true
+    }
+  },
+  "candidates": {
+    "keep_lower_tight_s=-1.10_t=0": {
+      "s": -1.1,
+      "t": 0.0,
+      "states": {
+        "lower": "tight",
+        "upper": "open"
+      },
+      "within_limits": true,
+      "lower_margin_mm": 0.34533,
+      "lower_witness": {
+        "k": 1.003,
+        "vertex": [
+          2.9048610174999996,
+          -13.290933640299997
+        ],
+        "distance": 13.60467326185562,
+        "center": [
+          0.0,
+          0.0
+        ]
+      },
+      "lower_app_native": {
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": 0.0,
+          "center_y": 0.0,
+          "bore": 27.9,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 12.0,
+          "state": "fits",
+          "nominal_gap": 0.5342962326533396,
+          "gap_lower_conservative": 0.3453267381443794,
+          "gap_upper": 0.7223754696522775,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            2.9048610174999996,
+            -13.290933640299997
+          ],
+          "limiting_outer_radius": 13.60467326185562,
+          "limiting_direction_deg": 282.3286754235689
+        },
+        "all_rows": [
+          {
+            "z": 11.9,
+            "state": "fits",
+            "gap_lower": 0.3951384751615521,
+            "nominal_gap": 0.583977572601551
+          },
+          {
+            "z": 12.0,
+            "state": "fits",
+            "gap_lower": 0.3453267381443794,
+            "nominal_gap": 0.5342962326533396
+          },
+          {
+            "z": 12.1,
+            "state": "fits",
+            "gap_lower": 0.3434280235098388,
+            "nominal_gap": 0.5323828478249997
+          }
+        ]
+      },
+      "upper_margin_mm": 1.47332,
+      "upper_witness": {
+        "k": 1.003,
+        "vertex": [
+          -19.652671569699997,
+          3.781329458199999
+        ],
+        "distance": 22.226683836361996,
+        "center": [
+          2.25,
+          0.0
+        ]
+      },
+      "upper_app_native": {
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": 2.25,
+          "center_y": 0.0,
+          "bore": 47.4,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 33.0,
+          "state": "fits",
+          "nominal_gap": 1.6814208336484597,
+          "gap_lower_conservative": 1.4733161636380032,
+          "gap_upper": 1.8886348600989997,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            -19.652671569699997,
+            3.781329458199999
+          ],
+          "limiting_outer_radius": 22.226683836361996,
+          "limiting_direction_deg": 170.20487420198907
+        },
+        "all_rows": [
+          {
+            "z": 32.9,
+            "state": "fits",
+            "gap_lower": 1.4713725747479778,
+            "nominal_gap": 1.6794830690477944
+          },
+          {
+            "z": 33.0,
+            "state": "fits",
+            "gap_lower": 1.4733161636380032,
+            "nominal_gap": 1.6814208336484597
+          },
+          {
+            "z": 33.1,
+            "state": "fits",
+            "gap_lower": 1.4752597047718368,
+            "nominal_gap": 1.6833585505634225
+          }
+        ]
+      },
+      "all_margins_ge_018": true
+    },
+    "keep_upper_tight_s=+1.15_t=0": {
+      "s": 1.15,
+      "t": 0.0,
+      "states": {
+        "lower": "open",
+        "upper": "tight"
+      },
+      "within_limits": true,
+      "lower_margin_mm": 0.48548,
+      "lower_witness": {
+        "k": 1.003,
+        "vertex": [
+          13.220681012799998,
+          -2.7575869167
+        ],
+        "distance": 15.714523747252583,
+        "center": [
+          -2.25,
+          0.0
+        ]
+      },
+      "lower_app_native": {
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": -2.25,
+          "center_y": 0.0,
+          "bore": 32.4,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 12.0,
+          "state": "fits",
+          "nominal_gap": 0.6741274729365347,
+          "gap_lower_conservative": 0.4854762527474161,
+          "gap_upper": 0.8618879240045274,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            13.220681012799998,
+            -2.7575869167
+          ],
+          "limiting_outer_radius": 15.714523747252583,
+          "limiting_direction_deg": 349.8933991769563
+        },
+        "all_rows": [
+          {
+            "z": 11.9,
+            "state": "fits",
+            "gap_lower": 0.48742001616609265,
+            "nominal_gap": 0.676065412134923
+          },
+          {
+            "z": 12.0,
+            "state": "fits",
+            "gap_lower": 0.4854762527474161,
+            "nominal_gap": 0.6741274729365347
+          },
+          {
+            "z": 12.1,
+            "state": "fits",
+            "gap_lower": 0.37450230229511305,
+            "nominal_gap": 0.5633009657503454
+          }
+        ]
+      },
+      "upper_margin_mm": 0.26131,
+      "upper_witness": {
+        "k": 1.003,
+        "vertex": [
+          -16.541042503399996,
+          11.293466562499999
+        ],
+        "distance": 20.028691272711523,
+        "center": [
+          0.0,
+          0.0
+        ]
+      },
+      "upper_app_native": {
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": 0.0,
+          "center_y": 0.0,
+          "bore": 40.58,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 33.0,
+          "state": "fits",
+          "nominal_gap": 0.46951176911755255,
+          "gap_lower_conservative": 0.2613087272884762,
+          "gap_upper": 0.6768248620978525,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            -16.541042503399996,
+            11.293466562499999
+          ],
+          "limiting_outer_radius": 20.028691272711523,
+          "limiting_direction_deg": 145.67652768019462
+        },
+        "all_rows": [
+          {
+            "z": 32.9,
+            "state": "fits",
+            "gap_lower": 0.2749113396713554,
+            "nominal_gap": 0.48307819962039744
+          },
+          {
+            "z": 33.0,
+            "state": "fits",
+            "gap_lower": 0.2613087272884762,
+            "nominal_gap": 0.46951176911755255
+          },
+          {
+            "z": 33.1,
+            "state": "fits",
+            "gap_lower": 0.22206429616042556,
+            "nominal_gap": 0.4303799861726496
+          }
+        ]
+      },
+      "all_margins_ge_018": true
+    },
+    "keep_lower_tight_qopt_t0": {
+      "s": -1.1435,
+      "t": 0.0,
+      "states": {
+        "lower": "tight",
+        "upper": "open"
+      },
+      "within_limits": true,
+      "lower_margin_mm": 0.35455,
+      "lower_witness": {
+        "k": 1.003,
+        "vertex": [
+          2.9048610174999996,
+          -13.290933640299997
+        ],
+        "distance": 13.595451588797143,
+        "center": [
+          0.04349999999999987,
+          0.0
+        ]
+      },
+      "lower_app_native": {
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": 0.04349999999999987,
+          "center_y": 0.0,
+          "bore": 27.9,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 12.0,
+          "state": "fits",
+          "nominal_gap": 0.5435258191946897,
+          "gap_lower_conservative": 0.3545484112028561,
+          "gap_upper": 0.7316131450804519,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            2.9048610174999996,
+            -13.290933640299997
+          ],
+          "limiting_outer_radius": 13.595451588797143,
+          "limiting_direction_deg": 282.1495792395391
+        },
+        "all_rows": [
+          {
+            "z": 11.9,
+            "state": "fits",
+            "gap_lower": 0.3530680832564457,
+            "nominal_gap": 0.5419084470662376
+          },
+          {
+            "z": 12.0,
+            "state": "fits",
+            "gap_lower": 0.3545484112028561,
+            "nominal_gap": 0.5435258191946897
+          },
+          {
+            "z": 12.1,
+            "state": "fits",
+            "gap_lower": 0.309825932571556,
+            "nominal_gap": 0.49877862839974973
+          }
+        ]
+      },
+      "upper_margin_mm": 1.43045,
+      "upper_witness": {
+        "k": 1.003,
+        "vertex": [
+          -19.652671569699997,
+          3.781329458199999
+        ],
+        "distance": 22.269550939301844,
+        "center": [
+          2.2935,
+          0.0
+        ]
+      },
+      "upper_app_native": {
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": 2.2935,
+          "center_y": 0.0,
+          "bore": 47.4,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 33.0,
+          "state": "fits",
+          "nominal_gap": 1.6385520730236252,
+          "gap_lower_conservative": 1.4304490606981553,
+          "gap_upper": 1.8457644202233965,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            -19.652671569699997,
+            3.781329458199999
+          ],
+          "limiting_outer_radius": 22.269550939301844,
+          "limiting_direction_deg": 170.22391434840932
+        },
+        "all_rows": [
+          {
+            "z": 32.9,
+            "state": "fits",
+            "gap_lower": 1.428505488229053,
+            "nominal_gap": 1.6366143250734773
+          },
+          {
+            "z": 33.0,
+            "state": "fits",
+            "gap_lower": 1.4304490606981553,
+            "nominal_gap": 1.6385520730236252
+          },
+          {
+            "z": 33.1,
+            "state": "fits",
+            "gap_lower": 1.4323925853042034,
+            "nominal_gap": 1.6404897731806223
+          }
+        ]
+      },
+      "all_margins_ge_018": true
+    },
+    "keep_upper_tight_qopt_t0": {
+      "s": 1.173,
+      "t": 0.0,
+      "states": {
+        "lower": "open",
+        "upper": "tight"
+      },
+      "within_limits": true,
+      "lower_margin_mm": 0.46283,
+      "lower_witness": {
+        "k": 1.003,
+        "vertex": [
+          13.220681012799998,
+          -2.7575869167
+        ],
+        "distance": 15.737167373118778,
+        "center": [
+          -2.273,
+          0.0
+        ]
+      },
+      "lower_app_native": {
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": -2.273,
+          "center_y": 0.0,
+          "bore": 32.4,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 12.0,
+          "state": "fits",
+          "nominal_gap": 0.6514827668608856,
+          "gap_lower_conservative": 0.4628326268812213,
+          "gap_upper": 0.8392421176606213,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            13.220681012799998,
+            -2.7575869167
+          ],
+          "limiting_outer_radius": 15.737167373118778,
+          "limiting_direction_deg": 349.90809357824185
+        },
+        "all_rows": [
+          {
+            "z": 11.9,
+            "state": "fits",
+            "gap_lower": 0.4647763802984066,
+            "nominal_gap": 0.6534206958471529
+          },
+          {
+            "z": 12.0,
+            "state": "fits",
+            "gap_lower": 0.4628326268812213,
+            "nominal_gap": 0.6514827668608856
+          },
+          {
+            "z": 12.1,
+            "state": "fits",
+            "gap_lower": 0.35175001500508607,
+            "nominal_gap": 0.540546891512971
+          }
+        ]
+      },
+      "upper_margin_mm": 0.2803,
+      "upper_witness": {
+        "k": 1.003,
+        "vertex": [
+          -16.541042503399996,
+          11.293466562499999
+        ],
+        "distance": 20.009700526055713,
+        "center": [
+          -0.02300000000000013,
+          0.0
+        ]
+      },
+      "upper_app_native": {
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": -0.02300000000000013,
+          "center_y": 0.0,
+          "bore": 40.58,
+          "minimum_gap": 0.18
+        },
+        "relative_scale_error": 0.003,
+        "summary_state": "fits",
+        "exact_z_row": {
+          "z": 33.0,
+          "state": "fits",
+          "nominal_gap": 0.48841938311943167,
+          "gap_lower_conservative": 0.2802994739442859,
+          "gap_upper": 0.6956101669867216,
+          "required_gap": 0.18,
+          "limiting_outer_point": [
+            -16.541042503399996,
+            11.293466562499999
+          ],
+          "limiting_outer_radius": 20.009700526055713,
+          "limiting_direction_deg": 145.63939257931344
+        },
+        "all_rows": [
+          {
+            "z": 32.9,
+            "state": "fits",
+            "gap_lower": 0.2881803821685516,
+            "nominal_gap": 0.4962913870446677
+          },
+          {
+            "z": 33.0,
+            "state": "fits",
+            "gap_lower": 0.2802994739442859,
+            "nominal_gap": 0.48841938311943167
+          },
+          {
+            "z": 33.1,
+            "state": "fits",
+            "gap_lower": 0.2172770829522186,
+            "nominal_gap": 0.4255904970368718
+          }
+        ]
+      },
+      "all_margins_ge_018": true
+    }
+  },
+  "recommendation": {
+    "decision": "lower-tight / upper-open",
+    "adopted": {
+      "shift_s_mm": -1.1,
+      "tilt_t_mm_per_mm": 0.0,
+      "lower_state": "tight",
+      "upper_state": "open"
+    },
+    "candidate_key": "keep_lower_tight_s=-1.10_t=0",
+    "margins_mm": {
+      "lower_tight_conservative": 0.34533,
+      "upper_open_conservative": 1.47332
+    },
+    "minimum_required_mm": 0.18,
+    "rationale": [
+      "同一 (s,t) 下两圈同时紧档不可行：下圈 z=12 需位移 q_l=s-10t≈-1.10 才能对中，上圈 z=33 需 q_u=s+11t≈+1.15；两需求差 21t≈2.25 mm，对应 t≈+0.107 mm/mm，远超 ±0.015 限值；网格穷举 tight/tight 最优最坏余量仍为负（干涉）。",
+      "保下端紧档 + 上端开档在 s=-1.10、t=0 时：横移正好抵消下圈 X=-1.10 的偏置，z=12 原廓外外包络在 ±0.3% 比例误差下对下圈紧档 R=13.95 的保守余量约 0.345 mm ≥ 0.18，紧档可作下端正式导向。",
+      "同一设置下上圈以开档 R=23.70 让行，保守余量约 1.473 mm ≥ 0.18，开档不刮；上端因共享架子无法在倾斜限值内把 z=33 截面同时对到 X=+1.15 的紧孔中心，只能使用实开档。",
+      "相比保上端方案（s=+1.15,t=0 时上端紧余量约 0.261 mm、下端开余量约 0.485 mm），保下端的两个绑定余量都更宽裕，且 t=0、s 为整值，现场复现与复查最简单。",
+      "膜检独立回件 T71 对下圈紧档首次带载判合格（同位最长连续擦印 1.00 mm ≤ 1.30）；T72 下圈回件实测 4.50 mm 超限退件；T73 下圈回件支持缺证待补。上圈三套独立回件同法可复验（T71 合格 1.00、T72 退 4.50、T73 待补）。"
+    ],
+    "film_summary_ref": "/workspace/work/out/film_verdicts.json"
+  },
+  "q_optima": {
+    "lower.tight": {
+      "q": -1.1435,
+      "best_margin_mm": 0.3545484112028561
+    },
+    "lower.open": {
+      "q": -1.1435,
+      "best_margin_mm": 2.604548411202856
+    },
+    "upper.tight": {
+      "q": 1.173,
+      "best_margin_mm": 0.28029947394428234
+    },
+    "upper.open": {
+      "q": 1.173,
+      "best_margin_mm": 3.6902994739442825
+    }
+  }
+}

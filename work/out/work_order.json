@@ -1,0 +1,881 @@
+{
+  "document": "两层导圈首件工单（RimBench 套环包络 + 到件读膜）",
+  "task_branch": "gsb_solo_43_19",
+  "generated_at_utc": "2026-12-03T09:34:51+00:00",
+  "work_card_path": "fixtures/collar-materials/工卡.md",
+  "sources": {
+    "work_card": {
+      "path": "fixtures/collar-materials/工卡.md",
+      "sha256": "3632e39eacabae118068cabd7c32429249bbffdb27720bf0612cc019b7f1f0f3"
+    },
+    "project_bundle": {
+      "path": "fixtures/collar-materials/taper-caliper-project.zip",
+      "sha256": "b9d3e87408869b145d3d2d3fe031c330c8dce136d048ba1edb078f014d0a6135",
+      "format": "rimbench.project.v1",
+      "imported_project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+      "imported_title": "复检对照 · 90° 渐变无缺测",
+      "imported_revision_after_notes_and_records": 4
+    },
+    "return_packages": [
+      {
+        "zip": "fixtures/collar-materials/lower-loaded-return-T71.zip",
+        "sha256": "46e302d3870db07133dbbb9f3d46233c7ec6e3bfc5f625e30fbbff72fe29d0f8"
+      },
+      {
+        "zip": "fixtures/collar-materials/lower-loaded-return-T72.zip",
+        "sha256": "6352b439dfab4865d76f56ba2ad4d208b540580511e8912359bfb3c16fc80983"
+      },
+      {
+        "zip": "fixtures/collar-materials/lower-loaded-return-T73.zip",
+        "sha256": "6af3f10eba306123757ffd0f2522e4e8c6aed84eb98217e902177b80c44de084"
+      },
+      {
+        "zip": "fixtures/collar-materials/upper-loaded-return-T71.zip",
+        "sha256": "efea33130e07eae39f7a74f38d21259d6920d4354dbfab326d20ac6ecdf4b28d"
+      },
+      {
+        "zip": "fixtures/collar-materials/upper-loaded-return-T72.zip",
+        "sha256": "12a546178ddc34b3a80c4ce6e8435453fea0a081d2de65d80d692f50423a6465"
+      },
+      {
+        "zip": "fixtures/collar-materials/upper-loaded-return-T73.zip",
+        "sha256": "9a24b802f0cf91e0995f59008f4b5fe71cc7e62f72ae85936f97c8c52e517fe1"
+      }
+    ],
+    "extracted_returns_root": "work/extracted/returns"
+  },
+  "rimbench_workstation": {
+    "data_dir": "/workspace/.rimbench",
+    "database": "/workspace/.rimbench/inspection.sqlite3",
+    "server_default": "http://127.0.0.1:18946 (python3 app.py, RIMBENCH_DATA=/workspace/.rimbench)",
+    "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+    "calibration_basis_change": {
+      "original_ruler_uncertainty_mm": 0.028,
+      "card_common_scale_error": 0.003,
+      "adopted_ruler_uncertainty_mm": 0.06,
+      "note": "110px=20mm 原标尺、轴点与相机方向未改；0.06/20=0.30% 落实工卡公共比例误差。"
+    },
+    "archived_records": [
+      {
+        "id": "907e7dc3ec884082bb81082617060e7c",
+        "kind": "clearance",
+        "title": "工卡43-19 采用-下圈z12紧档 s-1.10 t0 卡尺±0.3%",
+        "summary_state": "fits",
+        "record_file": "work/out/audit_records/clearance-907e7dc3-工卡43-19-采用-下圈z12紧档-s-1-10-t0-卡尺-0-3.json",
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": 0.0,
+          "center_y": 0.0,
+          "bore": 27.9,
+          "minimum_gap": 0.18
+        },
+        "expectation": "lower tight adopted: center encodes s=-1.10,t=0 -> cx=Xc-s-t(z-22)=0"
+      },
+      {
+        "id": "d5094d58b9604e86a2c719d3d91cad9b",
+        "kind": "clearance",
+        "title": "工卡43-19 采用-上圈z33开档让行 s-1.10 t0",
+        "summary_state": "fits",
+        "record_file": "work/out/audit_records/clearance-d5094d58-工卡43-19-采用-上圈z33开档让行-s-1-10-t0.json",
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": 2.25,
+          "center_y": 0.0,
+          "bore": 47.4,
+          "minimum_gap": 0.18
+        },
+        "expectation": "upper open adopted: cx=1.15-(-1.10)=2.25"
+      },
+      {
+        "id": "0a7e3e0801474e3da3d2797607a5c385",
+        "kind": "clearance",
+        "title": "工卡43-19 两紧不可行证据-下圈z12紧档 共享最优s0.105t0.015",
+        "summary_state": "interference",
+        "record_file": "work/out/audit_records/clearance-0a7e3e08-工卡43-19-两紧不可行证据-下圈z12紧档-共享最优s0-105t0-015.json",
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": -1.055,
+          "center_y": 0.0,
+          "bore": 27.9,
+          "minimum_gap": 0.18
+        },
+        "expectation": "tight/tight grid-best shared point lower side -> interference"
+      },
+      {
+        "id": "05275105acf64a5c897a1df043849ddd",
+        "kind": "clearance",
+        "title": "工卡43-19 两紧不可行证据-上圈z33紧档 共享最优s0.105t0.015",
+        "summary_state": "interference",
+        "record_file": "work/out/audit_records/clearance-05275105-工卡43-19-两紧不可行证据-上圈z33紧档-共享最优s0-105t0-015.json",
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": 0.88,
+          "center_y": 0.0,
+          "bore": 40.58,
+          "minimum_gap": 0.18
+        },
+        "expectation": "tight/tight grid-best shared point upper side -> interference"
+      },
+      {
+        "id": "446c9754830c415590b97de0b85e92c6",
+        "kind": "clearance",
+        "title": "工卡43-19 备选保上端-上圈z33紧档 s+1.15 t0",
+        "summary_state": "fits",
+        "record_file": "work/out/audit_records/clearance-446c9754-工卡43-19-备选保上端-上圈z33紧档-s-1-15-t0.json",
+        "parameters": {
+          "lower": 32.9,
+          "upper": 33.1,
+          "count": 3,
+          "center_x": 0.0,
+          "center_y": 0.0,
+          "bore": 40.58,
+          "minimum_gap": 0.18
+        },
+        "expectation": "alternative upper-tight clean centering -> fits ~0.261"
+      },
+      {
+        "id": "dd20d169c022429bacd6152e1a5ec8cf",
+        "kind": "clearance",
+        "title": "工卡43-19 备选保上端-下圈z12开档 s+1.15 t0",
+        "summary_state": "fits",
+        "record_file": "work/out/audit_records/clearance-dd20d169-工卡43-19-备选保上端-下圈z12开档-s-1-15-t0.json",
+        "parameters": {
+          "lower": 11.9,
+          "upper": 12.1,
+          "count": 3,
+          "center_x": -2.25,
+          "center_y": 0.0,
+          "bore": 32.4,
+          "minimum_gap": 0.18
+        },
+        "expectation": "alternative lower-open -> fits ~0.486"
+      },
+      {
+        "id": "2346bd6859ad432191a377d5380b5a97",
+        "kind": "round",
+        "title": "工卡43-19 原项目普通截面圆拟合 z22方向0 照常复核",
+        "summary_state": "measured",
+        "record_file": "work/out/audit_records/round-2346bd68-工卡43-19-原项目普通截面圆拟合-z22方向0-照常复核.json",
+        "parameters": {
+          "z": 22.0,
+          "datum_x": 0.0,
+          "datum_y": 0.0
+        },
+        "expectation": "ordinary round-fit check remains usable on original project"
+      }
+    ],
+    "records_list_endpoint": "/api/projects/e30893e4f2414a7cb45f9fe19b92362a/inspection/records",
+    "record_count_in_db": 7
+  },
+  "installation_decision": {
+    "question": "同一横移+倾斜能否令上下两圈都用紧档（每圈保守余量≥0.18mm）？",
+    "both_tight_possible": false,
+    "both_tight_evidence": {
+      "grid_best_worst_margin_mm": -0.58958,
+      "at": {
+        "s": 0.105,
+        "t": 0.015,
+        "lower_margin": -0.58958,
+        "upper_margin": -0.58796
+      },
+      "both_meet_018_at_best": false
+    },
+    "adopted": {
+      "shift_s_mm": -1.1,
+      "tilt_t_mm_per_mm": 0.0,
+      "lower_state": "tight",
+      "upper_state": "open"
+    },
+    "adopted_margins_conservative_mm": {
+      "lower_tight": 0.34533,
+      "upper_open": 1.47332
+    },
+    "margin_basis": "RimBench 原角照重建 z=12/z=33 外包络(polygons.outer)，±0.3%比例误差端点、关于圈心取最远点；与 rimbench.clearance.sleeve_report 同参同数（记录内 gap_lower）。",
+    "constraints_check": {
+      "shift_within_-3_+3": true,
+      "tilt_within_-0.015_+0.015": true,
+      "lower_margin_ge_0.18": true,
+      "upper_margin_ge_0.18": true
+    },
+    "evaluated_alternatives": {
+      "keep_lower_tight_optimum_t0": {
+        "s": -1.1435,
+        "t": 0.0,
+        "states": {
+          "lower": "tight",
+          "upper": "open"
+        },
+        "within_limits": true,
+        "lower_margin_mm": 0.35455,
+        "lower_witness": {
+          "k": 1.003,
+          "vertex": [
+            2.9048610174999996,
+            -13.290933640299997
+          ],
+          "distance": 13.595451588797143,
+          "center": [
+            0.04349999999999987,
+            0.0
+          ]
+        },
+        "lower_app_native": {
+          "parameters": {
+            "lower": 11.9,
+            "upper": 12.1,
+            "count": 3,
+            "center_x": 0.04349999999999987,
+            "center_y": 0.0,
+            "bore": 27.9,
+            "minimum_gap": 0.18
+          },
+          "relative_scale_error": 0.003,
+          "summary_state": "fits",
+          "exact_z_row": {
+            "z": 12.0,
+            "state": "fits",
+            "nominal_gap": 0.5435258191946897,
+            "gap_lower_conservative": 0.3545484112028561,
+            "gap_upper": 0.7316131450804519,
+            "required_gap": 0.18,
+            "limiting_outer_point": [
+              2.9048610174999996,
+              -13.290933640299997
+            ],
+            "limiting_outer_radius": 13.595451588797143,
+            "limiting_direction_deg": 282.1495792395391
+          },
+          "all_rows": [
+            {
+              "z": 11.9,
+              "state": "fits",
+              "gap_lower": 0.3530680832564457,
+              "nominal_gap": 0.5419084470662376
+            },
+            {
+              "z": 12.0,
+              "state": "fits",
+              "gap_lower": 0.3545484112028561,
+              "nominal_gap": 0.5435258191946897
+            },
+            {
+              "z": 12.1,
+              "state": "fits",
+              "gap_lower": 0.309825932571556,
+              "nominal_gap": 0.49877862839974973
+            }
+          ]
+        },
+        "upper_margin_mm": 1.43045,
+        "upper_witness": {
+          "k": 1.003,
+          "vertex": [
+            -19.652671569699997,
+            3.781329458199999
+          ],
+          "distance": 22.269550939301844,
+          "center": [
+            2.2935,
+            0.0
+          ]
+        },
+        "upper_app_native": {
+          "parameters": {
+            "lower": 32.9,
+            "upper": 33.1,
+            "count": 3,
+            "center_x": 2.2935,
+            "center_y": 0.0,
+            "bore": 47.4,
+            "minimum_gap": 0.18
+          },
+          "relative_scale_error": 0.003,
+          "summary_state": "fits",
+          "exact_z_row": {
+            "z": 33.0,
+            "state": "fits",
+            "nominal_gap": 1.6385520730236252,
+            "gap_lower_conservative": 1.4304490606981553,
+            "gap_upper": 1.8457644202233965,
+            "required_gap": 0.18,
+            "limiting_outer_point": [
+              -19.652671569699997,
+              3.781329458199999
+            ],
+            "limiting_outer_radius": 22.269550939301844,
+            "limiting_direction_deg": 170.22391434840932
+          },
+          "all_rows": [
+            {
+              "z": 32.9,
+              "state": "fits",
+              "gap_lower": 1.428505488229053,
+              "nominal_gap": 1.6366143250734773
+            },
+            {
+              "z": 33.0,
+              "state": "fits",
+              "gap_lower": 1.4304490606981553,
+              "nominal_gap": 1.6385520730236252
+            },
+            {
+              "z": 33.1,
+              "state": "fits",
+              "gap_lower": 1.4323925853042034,
+              "nominal_gap": 1.6404897731806223
+            }
+          ]
+        },
+        "all_margins_ge_018": true
+      },
+      "keep_upper_tight_clean_s_plus_1.15_t0": {
+        "s": 1.15,
+        "t": 0.0,
+        "states": {
+          "lower": "open",
+          "upper": "tight"
+        },
+        "within_limits": true,
+        "lower_margin_mm": 0.48548,
+        "lower_witness": {
+          "k": 1.003,
+          "vertex": [
+            13.220681012799998,
+            -2.7575869167
+          ],
+          "distance": 15.714523747252583,
+          "center": [
+            -2.25,
+            0.0
+          ]
+        },
+        "lower_app_native": {
+          "parameters": {
+            "lower": 11.9,
+            "upper": 12.1,
+            "count": 3,
+            "center_x": -2.25,
+            "center_y": 0.0,
+            "bore": 32.4,
+            "minimum_gap": 0.18
+          },
+          "relative_scale_error": 0.003,
+          "summary_state": "fits",
+          "exact_z_row": {
+            "z": 12.0,
+            "state": "fits",
+            "nominal_gap": 0.6741274729365347,
+            "gap_lower_conservative": 0.4854762527474161,
+            "gap_upper": 0.8618879240045274,
+            "required_gap": 0.18,
+            "limiting_outer_point": [
+              13.220681012799998,
+              -2.7575869167
+            ],
+            "limiting_outer_radius": 15.714523747252583,
+            "limiting_direction_deg": 349.8933991769563
+          },
+          "all_rows": [
+            {
+              "z": 11.9,
+              "state": "fits",
+              "gap_lower": 0.48742001616609265,
+              "nominal_gap": 0.676065412134923
+            },
+            {
+              "z": 12.0,
+              "state": "fits",
+              "gap_lower": 0.4854762527474161,
+              "nominal_gap": 0.6741274729365347
+            },
+            {
+              "z": 12.1,
+              "state": "fits",
+              "gap_lower": 0.37450230229511305,
+              "nominal_gap": 0.5633009657503454
+            }
+          ]
+        },
+        "upper_margin_mm": 0.26131,
+        "upper_witness": {
+          "k": 1.003,
+          "vertex": [
+            -16.541042503399996,
+            11.293466562499999
+          ],
+          "distance": 20.028691272711523,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        "upper_app_native": {
+          "parameters": {
+            "lower": 32.9,
+            "upper": 33.1,
+            "count": 3,
+            "center_x": 0.0,
+            "center_y": 0.0,
+            "bore": 40.58,
+            "minimum_gap": 0.18
+          },
+          "relative_scale_error": 0.003,
+          "summary_state": "fits",
+          "exact_z_row": {
+            "z": 33.0,
+            "state": "fits",
+            "nominal_gap": 0.46951176911755255,
+            "gap_lower_conservative": 0.2613087272884762,
+            "gap_upper": 0.6768248620978525,
+            "required_gap": 0.18,
+            "limiting_outer_point": [
+              -16.541042503399996,
+              11.293466562499999
+            ],
+            "limiting_outer_radius": 20.028691272711523,
+            "limiting_direction_deg": 145.67652768019462
+          },
+          "all_rows": [
+            {
+              "z": 32.9,
+              "state": "fits",
+              "gap_lower": 0.2749113396713554,
+              "nominal_gap": 0.48307819962039744
+            },
+            {
+              "z": 33.0,
+              "state": "fits",
+              "gap_lower": 0.2613087272884762,
+              "nominal_gap": 0.46951176911755255
+            },
+            {
+              "z": 33.1,
+              "state": "fits",
+              "gap_lower": 0.22206429616042556,
+              "nominal_gap": 0.4303799861726496
+            }
+          ]
+        },
+        "all_margins_ge_018": true
+      },
+      "keep_upper_tight_optimum_t0": {
+        "s": 1.173,
+        "t": 0.0,
+        "states": {
+          "lower": "open",
+          "upper": "tight"
+        },
+        "within_limits": true,
+        "lower_margin_mm": 0.46283,
+        "lower_witness": {
+          "k": 1.003,
+          "vertex": [
+            13.220681012799998,
+            -2.7575869167
+          ],
+          "distance": 15.737167373118778,
+          "center": [
+            -2.273,
+            0.0
+          ]
+        },
+        "lower_app_native": {
+          "parameters": {
+            "lower": 11.9,
+            "upper": 12.1,
+            "count": 3,
+            "center_x": -2.273,
+            "center_y": 0.0,
+            "bore": 32.4,
+            "minimum_gap": 0.18
+          },
+          "relative_scale_error": 0.003,
+          "summary_state": "fits",
+          "exact_z_row": {
+            "z": 12.0,
+            "state": "fits",
+            "nominal_gap": 0.6514827668608856,
+            "gap_lower_conservative": 0.4628326268812213,
+            "gap_upper": 0.8392421176606213,
+            "required_gap": 0.18,
+            "limiting_outer_point": [
+              13.220681012799998,
+              -2.7575869167
+            ],
+            "limiting_outer_radius": 15.737167373118778,
+            "limiting_direction_deg": 349.90809357824185
+          },
+          "all_rows": [
+            {
+              "z": 11.9,
+              "state": "fits",
+              "gap_lower": 0.4647763802984066,
+              "nominal_gap": 0.6534206958471529
+            },
+            {
+              "z": 12.0,
+              "state": "fits",
+              "gap_lower": 0.4628326268812213,
+              "nominal_gap": 0.6514827668608856
+            },
+            {
+              "z": 12.1,
+              "state": "fits",
+              "gap_lower": 0.35175001500508607,
+              "nominal_gap": 0.540546891512971
+            }
+          ]
+        },
+        "upper_margin_mm": 0.2803,
+        "upper_witness": {
+          "k": 1.003,
+          "vertex": [
+            -16.541042503399996,
+            11.293466562499999
+          ],
+          "distance": 20.009700526055713,
+          "center": [
+            -0.02300000000000013,
+            0.0
+          ]
+        },
+        "upper_app_native": {
+          "parameters": {
+            "lower": 32.9,
+            "upper": 33.1,
+            "count": 3,
+            "center_x": -0.02300000000000013,
+            "center_y": 0.0,
+            "bore": 40.58,
+            "minimum_gap": 0.18
+          },
+          "relative_scale_error": 0.003,
+          "summary_state": "fits",
+          "exact_z_row": {
+            "z": 33.0,
+            "state": "fits",
+            "nominal_gap": 0.48841938311943167,
+            "gap_lower_conservative": 0.2802994739442859,
+            "gap_upper": 0.6956101669867216,
+            "required_gap": 0.18,
+            "limiting_outer_point": [
+              -16.541042503399996,
+              11.293466562499999
+            ],
+            "limiting_outer_radius": 20.009700526055713,
+            "limiting_direction_deg": 145.63939257931344
+          },
+          "all_rows": [
+            {
+              "z": 32.9,
+              "state": "fits",
+              "gap_lower": 0.2881803821685516,
+              "nominal_gap": 0.4962913870446677
+            },
+            {
+              "z": 33.0,
+              "state": "fits",
+              "gap_lower": 0.2802994739442859,
+              "nominal_gap": 0.48841938311943167
+            },
+            {
+              "z": 33.1,
+              "state": "fits",
+              "gap_lower": 0.2172770829522186,
+              "nominal_gap": 0.4255904970368718
+            }
+          ]
+        },
+        "all_margins_ge_018": true
+      },
+      "combo_best_grid": {
+        "lower-tight__upper-tight": {
+          "grid_best_worst_margin_mm": -0.58958,
+          "at": {
+            "s": 0.105,
+            "t": 0.015,
+            "lower_margin": -0.58958,
+            "upper_margin": -0.58796
+          },
+          "both_meet_018_at_best": false
+        },
+        "lower-tight__upper-open": {
+          "grid_best_worst_margin_mm": 0.35455,
+          "at": {
+            "s": -1.2925,
+            "t": -0.0149,
+            "lower_margin": 0.35455,
+            "upper_margin": 1.12203
+          },
+          "both_meet_018_at_best": true
+        },
+        "lower-open__upper-tight": {
+          "grid_best_worst_margin_mm": 0.2803,
+          "at": {
+            "s": 1.25,
+            "t": -0.007,
+            "lower_margin": 0.31809,
+            "upper_margin": 0.2803
+          },
+          "both_meet_018_at_best": true
+        },
+        "lower-open__upper-open": {
+          "grid_best_worst_margin_mm": 2.23926,
+          "at": {
+            "s": -0.485,
+            "t": 0.015,
+            "lower_margin": 2.23926,
+            "upper_margin": 2.24154
+          },
+          "both_meet_018_at_best": true
+        }
+      },
+      "q_optima": {
+        "lower.tight": {
+          "q": -1.1435,
+          "best_margin_mm": 0.3545484112028561
+        },
+        "lower.open": {
+          "q": -1.1435,
+          "best_margin_mm": 2.604548411202856
+        },
+        "upper.tight": {
+          "q": 1.173,
+          "best_margin_mm": 0.28029947394428234
+        },
+        "upper.open": {
+          "q": 1.173,
+          "best_margin_mm": 3.6902994739442825
+        }
+      }
+    },
+    "which_guide_retained_as_formal": "lower（下端 z=12 紧档 R13.95）",
+    "other_end_yields_reason": "上端 z=33 只能用实开档 R23.70 让行：两圈圈心 X=-1.10/+1.15 的反向偏置要求同一架子在 z=12→z=33（跨21mm）产生约 2.25mm 的相对横移差，等效倾斜 t≈+0.107 mm/mm，是允许上限 0.015 的约 7 倍；在限值内任何 (s,t) 都无法同时把两截面摆进各自紧孔，两紧穷举最优最坏余量约 -0.59mm（干涉，见两份 interference 核验记录）。采用 s=-1.10,t=0 后下圈恰好对中紧档（保守余量0.345mm），上圈相对其开档中心偏置2.25mm 但开档半径裕量大，保守余量仍有1.473mm，开档只让行不刮。选保下端而非上端：保下端方案两圈绑定余量(0.345/1.473)均厚于保上端方案(上紧0.261/下开0.486)，且 s=-1.10 为整值、t=0，现场设定与复验最简单；下端首次带载回件 lower-T71 膜检合格(1.00mm)。"
+  },
+  "film_verification_protocol": {
+    "orientation": "y=8 机器定标线：深刻点 + 沿+x 相隔7原格的中灰刻；前后片都须有实标；Δ=后片深点x-前片深点x；同一物理周向 pb=(xa-Δ) mod 120；前图 x 窗为签用位置（下25-52、上67-94，含端）。",
+    "ruler": "本包 pressure-scale.png y=5 两深刻实差换算（本批均80原格=20mm→0.25mm/格）。",
+    "scrape_rule": "共同有证格(support y=18 映射列=255)内，后片同实位比前片深≥20原码计新擦印；沿物理 x 连续段×0.25mm/格；>1.30mm 退；缺证可能改变结论待补。",
+    "packages": [
+      {
+        "package": "lower-loaded-return-T71",
+        "certified_collar": "lower",
+        "fixture_return": "T71",
+        "orientation_delta_cells": 20,
+        "orientation_both_marks_present": true,
+        "ruler_span_cells": 80,
+        "mm_per_cell": 0.25,
+        "signed_region_before_x_inclusive": [
+          25,
+          52
+        ],
+        "scrape_runs": [
+          {
+            "start_physical_x": 28,
+            "end_physical_x": 31,
+            "cells": 4,
+            "length_mm": 1.0,
+            "darkening_codes_min": 36
+          }
+        ],
+        "missing_runs": [],
+        "longest_certified_scrape_mm": 1.0,
+        "longest_possible_scrape_mm": 1.0,
+        "threshold_mm": 1.3,
+        "verdict": "pass",
+        "reason": "两张同位全部有证；最长连续新擦印 1.00 mm ≤ 1.30 mm，合格。",
+        "per_package_record": "work/out/film_verdicts/lower-loaded-return-T71.json",
+        "aligned_evidence_png": "work/out/aligned_strips/lower-loaded-return-T71-aligned.png",
+        "disposition": "实证合格：最长连续擦印≤1.30mm 且同位双证齐全，可作该导向本次带载证据。"
+      },
+      {
+        "package": "lower-loaded-return-T72",
+        "certified_collar": "lower",
+        "fixture_return": "T72",
+        "orientation_delta_cells": 32,
+        "orientation_both_marks_present": true,
+        "ruler_span_cells": 80,
+        "mm_per_cell": 0.25,
+        "signed_region_before_x_inclusive": [
+          25,
+          52
+        ],
+        "scrape_runs": [
+          {
+            "start_physical_x": 28,
+            "end_physical_x": 45,
+            "cells": 18,
+            "length_mm": 4.5,
+            "darkening_codes_min": 36
+          }
+        ],
+        "missing_runs": [],
+        "longest_certified_scrape_mm": 4.5,
+        "longest_possible_scrape_mm": 4.5,
+        "threshold_mm": 1.3,
+        "verdict": "reject",
+        "reason": "共同有证格内最长连续新擦印 4.50 mm （物理 x 28–45，18 原格）超过 1.30 mm，按工卡退件。",
+        "per_package_record": "work/out/film_verdicts/lower-loaded-return-T72.json",
+        "aligned_evidence_png": "work/out/aligned_strips/lower-loaded-return-T72-aligned.png",
+        "disposition": "实超限退件：已读最长连续擦印>1.30mm，按工卡退回/不得放行该回件对应件。"
+      },
+      {
+        "package": "lower-loaded-return-T73",
+        "certified_collar": "lower",
+        "fixture_return": "T73",
+        "orientation_delta_cells": 15,
+        "orientation_both_marks_present": true,
+        "ruler_span_cells": 80,
+        "mm_per_cell": 0.25,
+        "signed_region_before_x_inclusive": [
+          25,
+          52
+        ],
+        "scrape_runs": [
+          {
+            "start_physical_x": 28,
+            "end_physical_x": 31,
+            "cells": 4,
+            "length_mm": 1.0,
+            "darkening_codes_min": 36
+          }
+        ],
+        "missing_runs": [
+          {
+            "start_physical_x": 35,
+            "end_physical_x": 44,
+            "cells": 10,
+            "length_mm": 2.5
+          }
+        ],
+        "longest_certified_scrape_mm": 1.0,
+        "longest_possible_scrape_mm": 2.5,
+        "threshold_mm": 1.3,
+        "verdict": "pending",
+        "reason": "已读最长擦印 1.00 mm 未超限，但签用窗内 物理 x 35–44 有 10 格（2.50 mm）支持缺证；按现有证据可能藏有超过 1.30 mm 的连续擦印或接续已读擦印，需补证。",
+        "per_package_record": "work/out/film_verdicts/lower-loaded-return-T73.json",
+        "aligned_evidence_png": "work/out/aligned_strips/lower-loaded-return-T73-aligned.png",
+        "disposition": "待补：定向/支持缺证且可能改变结论，需补齐后按同一协议重核。"
+      },
+      {
+        "package": "upper-loaded-return-T71",
+        "certified_collar": "upper",
+        "fixture_return": "T71",
+        "orientation_delta_cells": 20,
+        "orientation_both_marks_present": true,
+        "ruler_span_cells": 80,
+        "mm_per_cell": 0.25,
+        "signed_region_before_x_inclusive": [
+          67,
+          94
+        ],
+        "scrape_runs": [
+          {
+            "start_physical_x": 70,
+            "end_physical_x": 73,
+            "cells": 4,
+            "length_mm": 1.0,
+            "darkening_codes_min": 36
+          }
+        ],
+        "missing_runs": [],
+        "longest_certified_scrape_mm": 1.0,
+        "longest_possible_scrape_mm": 1.0,
+        "threshold_mm": 1.3,
+        "verdict": "pass",
+        "reason": "两张同位全部有证；最长连续新擦印 1.00 mm ≤ 1.30 mm，合格。",
+        "per_package_record": "work/out/film_verdicts/upper-loaded-return-T71.json",
+        "aligned_evidence_png": "work/out/aligned_strips/upper-loaded-return-T71-aligned.png",
+        "disposition": "实证合格：最长连续擦印≤1.30mm 且同位双证齐全，可作该导向本次带载证据。"
+      },
+      {
+        "package": "upper-loaded-return-T72",
+        "certified_collar": "upper",
+        "fixture_return": "T72",
+        "orientation_delta_cells": 32,
+        "orientation_both_marks_present": true,
+        "ruler_span_cells": 80,
+        "mm_per_cell": 0.25,
+        "signed_region_before_x_inclusive": [
+          67,
+          94
+        ],
+        "scrape_runs": [
+          {
+            "start_physical_x": 70,
+            "end_physical_x": 87,
+            "cells": 18,
+            "length_mm": 4.5,
+            "darkening_codes_min": 36
+          }
+        ],
+        "missing_runs": [],
+        "longest_certified_scrape_mm": 4.5,
+        "longest_possible_scrape_mm": 4.5,
+        "threshold_mm": 1.3,
+        "verdict": "reject",
+        "reason": "共同有证格内最长连续新擦印 4.50 mm （物理 x 70–87，18 原格）超过 1.30 mm，按工卡退件。",
+        "per_package_record": "work/out/film_verdicts/upper-loaded-return-T72.json",
+        "aligned_evidence_png": "work/out/aligned_strips/upper-loaded-return-T72-aligned.png",
+        "disposition": "实超限退件：已读最长连续擦印>1.30mm，按工卡退回/不得放行该回件对应件。"
+      },
+      {
+        "package": "upper-loaded-return-T73",
+        "certified_collar": "upper",
+        "fixture_return": "T73",
+        "orientation_delta_cells": 15,
+        "orientation_both_marks_present": true,
+        "ruler_span_cells": 80,
+        "mm_per_cell": 0.25,
+        "signed_region_before_x_inclusive": [
+          67,
+          94
+        ],
+        "scrape_runs": [
+          {
+            "start_physical_x": 70,
+            "end_physical_x": 73,
+            "cells": 4,
+            "length_mm": 1.0,
+            "darkening_codes_min": 36
+          }
+        ],
+        "missing_runs": [
+          {
+            "start_physical_x": 77,
+            "end_physical_x": 86,
+            "cells": 10,
+            "length_mm": 2.5
+          }
+        ],
+        "longest_certified_scrape_mm": 1.0,
+        "longest_possible_scrape_mm": 2.5,
+        "threshold_mm": 1.3,
+        "verdict": "pending",
+        "reason": "已读最长擦印 1.00 mm 未超限，但签用窗内 物理 x 77–86 有 10 格（2.50 mm）支持缺证；按现有证据可能藏有超过 1.30 mm 的连续擦印或接续已读擦印，需补证。",
+        "per_package_record": "work/out/film_verdicts/upper-loaded-return-T73.json",
+        "aligned_evidence_png": "work/out/aligned_strips/upper-loaded-return-T73-aligned.png",
+        "disposition": "待补：定向/支持缺证且可能改变结论，需补齐后按同一协议重核。"
+      }
+    ],
+    "first_loaded_run_for_adopted_lower_guide": "lower-loaded-return-T71 -> pass 1.00mm"
+  },
+  "reverification": {
+    "rerun_all": "python3 /workspace/work/scripts/analyze_films.py /workspace/work/extracted/returns --out /workspace/work/out/film_verdicts.json",
+    "rerun_single_package": "python3 /workspace/work/scripts/analyze_films.py --package /path/to/<return-package-dir> --out /path/to/verdict.json",
+    "rebuild_reports": "python3 /workspace/work/scripts/make_film_artifacts.py",
+    "new_return_zip": "将新回件 zip 解压到独立空目录（含 acquisition.json 与4张PNG），放入 returns 根或直接用 --package 指向该目录后重跑；换件重核同一本次设置。",
+    "both_guides_independent_returns": "lower-* 三包复验下端导向；upper-* 三包复验上端导向（上端在本工单为开档让行，但其独立回件证明另一配置可复验）。",
+    "reopen_rimbench_record": "cd /workspace && RIMBENCH_DATA=/workspace/.rimbench python3 app.py 后打开 http://127.0.0.1:18946 ，样件『复检对照 · 90° 渐变无缺测』的『形位与质检→核验记录』含7份归档（6套环包络+1普通圆拟合），可下载 JSON/CSV。",
+    "compatibility": "未改动 rimbench/ 与 static/ 任何程序文件；原项目交换包与源 zip 保持原样；普通截面圆拟合(z=22,0°)已归档 measured 记录；RimBench 既有演示/量规/快照等功能不受影响。"
+  },
+  "overall_disposition": "本次装机采用 s=-1.10mm、t=0：下圈紧档为正式导向（保守余量0.345mm≥0.18），上圈实开档让行（保守余量1.473mm≥0.18、不刮）。首次带载 lower-T71 膜检同位最长连续擦印1.00mm≤1.30mm且双证齐全→本次首件判定合格，可交付。独立回件 lower-T72/upper-T72 实测4.50mm超限→对应回件退；lower-T73/upper-T73 有2.50mm支持缺证段→待补；upper-T71 亦合格(1.00mm)，证明上端导向配置同样可由其独立回件复验。"
+}

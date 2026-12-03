@@ -1,0 +1,1249 @@
+{
+  "result": {
+    "detail": "从重建凸轮廓计算圆拟合、径向残差与指定圆心的径向极差。",
+    "fitted_circle": {
+      "center": [
+        0.002155474793830778,
+        0.02673311532685519
+      ],
+      "datum": {
+        "maximum_point": [
+          -13.6673286,
+          9.2146873
+        ],
+        "maximum_radius": 16.47037634575163,
+        "minimum_point": [
+          14.791571415896117,
+          -6.0992434536683255
+        ],
+        "minimum_radius": 16.007948425791742,
+        "spread": 0.4624279199598895
+      },
+      "diameter": 32.37646770726261,
+      "polygon": [
+        [
+          13.757936,
+          8.9183903
+        ],
+        [
+          9.0131539,
+          13.6631724
+        ],
+        [
+          3.003264,
+          16.1525503
+        ],
+        [
+          -2.9525931,
+          16.1525503
+        ],
+        [
+          -9.4001177,
+          13.4818982
+        ],
+        [
+          -13.6673286,
+          9.2146873
+        ],
+        [
+          -16.0240407,
+          3.5250809
+        ],
+        [
+          -16.0240407,
+          -3.210944
+        ],
+        [
+          -13.5031589,
+          -9.296891
+        ],
+        [
+          -9.352898,
+          -13.4471519
+        ],
+        [
+          -3.1798702,
+          -16.0041037
+        ],
+        [
+          3.443763,
+          -16.0041037
+        ],
+        [
+          9.2537682,
+          -13.5975207
+        ],
+        [
+          13.4053069,
+          -9.4459821
+        ],
+        [
+          16.1326133,
+          -2.8616819
+        ],
+        [
+          16.1326133,
+          3.1854122
+        ]
+      ],
+      "radius": 16.188233853631306,
+      "rms": 0.10736720531723723
+    },
+    "normal_coverage": {
+      "distinct": 16,
+      "from": 0.0,
+      "gap": 22.5,
+      "to": 22.5
+    },
+    "origin": {
+      "distance": 0.02681987186147204,
+      "offset": [
+        0.002155474793830778,
+        0.02673311532685519
+      ],
+      "radii": {
+        "maximum_point": [
+          -13.6673286,
+          9.2146873
+        ],
+        "maximum_radius": 16.483517012372065,
+        "minimum_point": [
+          14.781804170466065,
+          -6.122823670412048
+        ],
+        "minimum_radius": 15.999709504643077,
+        "spread": 0.4838075077289883
+      },
+      "state": "available"
+    },
+    "parameters": {
+      "datum_x": 0.0,
+      "datum_y": 0.0,
+      "z": 22.0
+    },
+    "polar": [
+      {
+        "angle": 0.0,
+        "circle_residual": -0.05777602842513829,
+        "datum_radius": 16.1326133,
+        "datum_residual": -0.055620553631307246,
+        "radius": 16.130457825206168
+      },
+      {
+        "angle": 2.5,
+        "circle_residual": -0.04240878057750663,
+        "datum_radius": 16.147982601336487,
+        "datum_residual": -0.040251252294819295,
+        "radius": 16.1458250730538
+      },
+      {
+        "angle": 5.0,
+        "circle_residual": 0.00383969996696365,
+        "datum_radius": 16.194237261955646,
+        "datum_residual": 0.006003408324339432,
+        "radius": 16.19207355359827
+      },
+      {
+        "angle": 7.5,
+        "circle_residual": 0.08141305628837969,
+        "datum_radius": 16.271820984220547,
+        "datum_residual": 0.08358713058924039,
+        "radius": 16.269646909919686
+      },
+      {
+        "angle": 10.0,
+        "circle_residual": 0.19106228398369396,
+        "datum_radius": 16.38148486408191,
+        "datum_residual": 0.19325101045060222,
+        "radius": 16.379296137615
+      },
+      {
+        "angle": 12.5,
+        "circle_residual": 0.17168404730612252,
+        "datum_radius": 16.372328160106363,
+        "datum_residual": 0.18409430647505687,
+        "radius": 16.35991790093743
+      },
+      {
+        "angle": 15.0,
+        "circle_residual": 0.062164542918871746,
+        "datum_radius": 16.26272557673047,
+        "datum_residual": 0.07449172309916463,
+        "radius": 16.250398396550178
+      },
+      {
+        "angle": 17.5,
+        "circle_residual": -0.015317038804145255,
+        "datum_radius": 16.185185219253455,
+        "datum_residual": -0.0030486343778513003,
+        "radius": 16.17291681482716
+      },
+      {
+        "angle": 20.0,
+        "circle_residual": -0.06151080498113615,
+        "datum_radius": 16.138956411543017,
+        "datum_residual": -0.04927744208828955,
+        "radius": 16.12672304865017
+      },
+      {
+        "angle": 22.5,
+        "circle_residual": -0.07685987383947435,
+        "datum_radius": 16.123595699232453,
+        "datum_residual": -0.06463815439885323,
+        "radius": 16.111373979791832
+      },
+      {
+        "angle": 25.0,
+        "circle_residual": -0.061510808795318894,
+        "datum_radius": 16.138956407725942,
+        "datum_residual": -0.0492774459053642,
+        "radius": 16.126723044835988
+      },
+      {
+        "angle": 27.5,
+        "circle_residual": -0.015317046468968698,
+        "datum_radius": 16.185185211582816,
+        "datum_residual": -0.0030486420484905352,
+        "radius": 16.172916807162338
+      },
+      {
+        "angle": 30.0,
+        "circle_residual": 0.062164531329617745,
+        "datum_radius": 16.262725565132424,
+        "datum_residual": 0.07449171150111766,
+        "radius": 16.250398384960924
+      },
+      {
+        "angle": 32.5,
+        "circle_residual": 0.17168403167960378,
+        "datum_radius": 16.372328144467993,
+        "datum_residual": 0.18409429083668627,
+        "radius": 16.35991788531091
+      },
+      {
+        "angle": 35.0,
+        "circle_residual": 0.07296710886464908,
+        "datum_radius": 16.281943404775454,
+        "datum_residual": 0.0937095511441477,
+        "radius": 16.261200962495955
+      },
+      {
+        "angle": 37.5,
+        "circle_residual": -0.035891544886734295,
+        "datum_radius": 16.17294589323938,
+        "datum_residual": -0.015287960391926703,
+        "radius": 16.152342308744572
+      },
+      {
+        "angle": 40.0,
+        "circle_residual": -0.11290559517799537,
+        "datum_radius": 16.09583360546267,
+        "datum_residual": -0.09240024816863723,
+        "radius": 16.07532825845331
+      },
+      {
+        "angle": 42.5,
+        "circle_residual": -0.15882062290722132,
+        "datum_radius": 16.0498600095001,
+        "datum_residual": -0.13837384413120546,
+        "radius": 16.029413230724085
+      },
+      {
+        "angle": 45.0,
+        "circle_residual": -0.1740770724757077,
+        "datum_radius": 16.034584099128853,
+        "datum_residual": -0.1536497545024531,
+        "radius": 16.0141567811556
+      },
+      {
+        "angle": 47.5,
+        "circle_residual": -0.15882062290722132,
+        "datum_radius": 16.0498600095001,
+        "datum_residual": -0.13837384413120546,
+        "radius": 16.029413230724085
+      },
+      {
+        "angle": 50.0,
+        "circle_residual": -0.11290559517799892,
+        "datum_radius": 16.09583360546267,
+        "datum_residual": -0.09240024816863723,
+        "radius": 16.075328258453307
+      },
+      {
+        "angle": 52.5,
+        "circle_residual": -0.035891544886734295,
+        "datum_radius": 16.17294589323938,
+        "datum_residual": -0.015287960391926703,
+        "radius": 16.152342308744572
+      },
+      {
+        "angle": 55.0,
+        "circle_residual": 0.07296710886464908,
+        "datum_radius": 16.28194340477545,
+        "datum_residual": 0.09370955114414414,
+        "radius": 16.261200962495955
+      },
+      {
+        "angle": 57.5,
+        "circle_residual": 0.10610065841934357,
+        "datum_radius": 16.320251288715045,
+        "datum_residual": 0.1320174350837391,
+        "radius": 16.29433451205065
+      },
+      {
+        "angle": 60.0,
+        "circle_residual": -0.0029798044020701298,
+        "datum_radius": 16.210997329149023,
+        "datum_residual": 0.02276347551771707,
+        "radius": 16.185254049229236
+      },
+      {
+        "angle": 62.5,
+        "circle_residual": -0.08015077772438062,
+        "datum_radius": 16.133703612373818,
+        "datum_residual": -0.0545302412574884,
+        "radius": 16.108083075906926
+      },
+      {
+        "angle": 65.0,
+        "circle_residual": -0.126159361633718,
+        "datum_radius": 16.087621850011388,
+        "datum_residual": -0.10061200361991851,
+        "radius": 16.06207449199759
+      },
+      {
+        "angle": 67.5,
+        "circle_residual": -0.14144689797825194,
+        "datum_radius": 16.072309998242073,
+        "datum_residual": -0.11592385538923367,
+        "radius": 16.046786955653054
+      },
+      {
+        "angle": 70.0,
+        "circle_residual": -0.12615936261957117,
+        "datum_radius": 16.087621849023964,
+        "datum_residual": -0.10061200460734199,
+        "radius": 16.062074491011735
+      },
+      {
+        "angle": 72.5,
+        "circle_residual": -0.08015077970551943,
+        "datum_radius": 16.133703610389528,
+        "datum_residual": -0.054530243241778464,
+        "radius": 16.108083073925787
+      },
+      {
+        "angle": 75.0,
+        "circle_residual": -0.0029798073975584316,
+        "datum_radius": 16.210997326148767,
+        "datum_residual": 0.022763472517461025,
+        "radius": 16.185254046233748
+      },
+      {
+        "angle": 77.5,
+        "circle_residual": 0.10610065438034155,
+        "datum_radius": 16.320251284669617,
+        "datum_residual": 0.1320174310383102,
+        "radius": 16.294334508011648
+      },
+      {
+        "angle": 80.0,
+        "circle_residual": 0.18635005409026917,
+        "datum_radius": 16.401729424443076,
+        "datum_residual": 0.2134955708117694,
+        "radius": 16.374583907721576
+      },
+      {
+        "angle": 82.5,
+        "circle_residual": 0.0767323718511328,
+        "datum_radius": 16.291930019807637,
+        "datum_residual": 0.1036961661763307,
+        "radius": 16.26496622548244
+      },
+      {
+        "angle": 85.0,
+        "circle_residual": -0.0008186670589900302,
+        "datum_radius": 16.21425041805675,
+        "datum_residual": 0.026016564425443534,
+        "radius": 16.187415186572316
+      },
+      {
+        "angle": 87.5,
+        "circle_residual": -0.047053842179913374,
+        "datum_radius": 16.16793859502059,
+        "datum_residual": -0.020295258610715905,
+        "radius": 16.141180011451393
+      },
+      {
+        "angle": 90.0,
+        "circle_residual": -0.06241666895816067,
+        "datum_radius": 16.1525503,
+        "datum_residual": -0.03568355363130493,
+        "radius": 16.125817184673146
+      },
+      {
+        "angle": 92.5,
+        "circle_residual": -0.047053842179913374,
+        "datum_radius": 16.16793859502059,
+        "datum_residual": -0.020295258610715905,
+        "radius": 16.141180011451393
+      },
+      {
+        "angle": 95.0,
+        "circle_residual": -0.0008186670589900302,
+        "datum_radius": 16.21425041805675,
+        "datum_residual": 0.026016564425443534,
+        "radius": 16.187415186572316
+      },
+      {
+        "angle": 97.5,
+        "circle_residual": 0.0767323718511328,
+        "datum_radius": 16.291930019807637,
+        "datum_residual": 0.1036961661763307,
+        "radius": 16.26496622548244
+      },
+      {
+        "angle": 100.0,
+        "circle_residual": 0.18635005409026917,
+        "datum_radius": 16.401729424443076,
+        "datum_residual": 0.2134955708117694,
+        "radius": 16.374583907721576
+      },
+      {
+        "angle": 102.5,
+        "circle_residual": 0.08808578538383216,
+        "datum_radius": 16.300561236992312,
+        "datum_residual": 0.11232738336100567,
+        "radius": 16.27631963901514
+      },
+      {
+        "angle": 105.0,
+        "circle_residual": -0.020874075368304545,
+        "datum_radius": 16.191439093783295,
+        "datum_residual": 0.00320524015198842,
+        "radius": 16.167359778263002
+      },
+      {
+        "angle": 107.5,
+        "circle_residual": -0.09795972554920596,
+        "datum_radius": 16.114238633904446,
+        "datum_residual": -0.07399521972686074,
+        "radius": 16.0902741280821
+      },
+      {
+        "angle": 110.0,
+        "circle_residual": -0.14391743922193712,
+        "datum_radius": 16.06821247180827,
+        "datum_residual": -0.12002138182303668,
+        "radius": 16.04431641440937
+      },
+      {
+        "angle": 112.5,
+        "circle_residual": -0.15918807025659376,
+        "datum_radius": 16.052919097026457,
+        "datum_residual": -0.13531475660484915,
+        "radius": 16.029045783374713
+      },
+      {
+        "angle": 115.0,
+        "circle_residual": -0.14391743309126426,
+        "datum_radius": 16.06821247794807,
+        "datum_residual": -0.1200213756832369,
+        "radius": 16.044316420540042
+      },
+      {
+        "angle": 117.5,
+        "circle_residual": -0.09795971322925112,
+        "datum_radius": 16.11423864624275,
+        "datum_residual": -0.07399520738855614,
+        "radius": 16.090274140402055
+      },
+      {
+        "angle": 120.0,
+        "circle_residual": -0.020874056740481706,
+        "datum_radius": 16.191439112438864,
+        "datum_residual": 0.0032052588075579536,
+        "radius": 16.167359796890825
+      },
+      {
+        "angle": 122.5,
+        "circle_residual": 0.08808581050089259,
+        "datum_radius": 16.300561262146783,
+        "datum_residual": 0.11232740851547618,
+        "radius": 16.2763196641322
+      },
+      {
+        "angle": 125.0,
+        "circle_residual": 0.22375066251981224,
+        "datum_radius": 16.429631631776797,
+        "datum_residual": 0.24139777814549035,
+        "radius": 16.41198451615112
+      },
+      {
+        "angle": 127.5,
+        "circle_residual": 0.11388260640653769,
+        "datum_radius": 16.31964543917077,
+        "datum_residual": 0.13141158553946397,
+        "radius": 16.302116460037844
+      },
+      {
+        "angle": 130.0,
+        "circle_residual": 0.036154435909075744,
+        "datum_radius": 16.24183369084573,
+        "datum_residual": 0.053599837214424184,
+        "radius": 16.224388289540382
+      },
+      {
+        "angle": 132.5,
+        "circle_residual": -0.010186343341398896,
+        "datum_radius": 16.195443083307346,
+        "datum_residual": 0.007209229676039541,
+        "radius": 16.178047510289908
+      },
+      {
+        "angle": 135.0,
+        "circle_residual": -0.025584259809374288,
+        "datum_radius": 16.1800286101084,
+        "datum_residual": -0.008205243522905192,
+        "radius": 16.162649593821932
+      },
+      {
+        "angle": 137.5,
+        "circle_residual": -0.010186343341398896,
+        "datum_radius": 16.195443083307346,
+        "datum_residual": 0.007209229676039541,
+        "radius": 16.178047510289908
+      },
+      {
+        "angle": 140.0,
+        "circle_residual": 0.036154435909075744,
+        "datum_radius": 16.24183369084573,
+        "datum_residual": 0.053599837214424184,
+        "radius": 16.224388289540382
+      },
+      {
+        "angle": 142.5,
+        "circle_residual": 0.11388260640653769,
+        "datum_radius": 16.31964543917077,
+        "datum_residual": 0.13141158553946397,
+        "radius": 16.302116460037844
+      },
+      {
+        "angle": 145.0,
+        "circle_residual": 0.22375066251981224,
+        "datum_radius": 16.429631631776797,
+        "datum_residual": 0.24139777814549035,
+        "radius": 16.41198451615112
+      },
+      {
+        "angle": 147.5,
+        "circle_residual": 0.2058637242246384,
+        "datum_radius": 16.40246359765325,
+        "datum_residual": 0.21422974402194228,
+        "radius": 16.394097577855945
+      },
+      {
+        "angle": 150.0,
+        "circle_residual": 0.09611540619973624,
+        "datum_radius": 16.292659274313202,
+        "datum_residual": 0.10442542068189553,
+        "radius": 16.284349259831043
+      },
+      {
+        "angle": 152.5,
+        "circle_residual": 0.018471945557305247,
+        "datum_radius": 16.2149761916833,
+        "datum_residual": 0.02674233805199222,
+        "radius": 16.20670579918861
+      },
+      {
+        "angle": 155.0,
+        "circle_residual": -0.027818331987756295,
+        "datum_radius": 16.16866229189392,
+        "datum_residual": -0.01957156173738639,
+        "radius": 16.16041552164355
+      },
+      {
+        "angle": 157.5,
+        "circle_residual": -0.043199470457754074,
+        "datum_radius": 16.153273304324063,
+        "datum_residual": -0.03496054930724313,
+        "radius": 16.145034383173552
+      },
+      {
+        "angle": 160.0,
+        "circle_residual": -0.027818339491467725,
+        "datum_radius": 16.16866228438638,
+        "datum_residual": -0.019571569244927645,
+        "radius": 16.16041551413984
+      },
+      {
+        "angle": 162.5,
+        "circle_residual": 0.018471930478149545,
+        "datum_radius": 16.214976176596448,
+        "datum_residual": 0.02674232296514134,
+        "radius": 16.206705784109456
+      },
+      {
+        "angle": 165.0,
+        "circle_residual": 0.09611538339999015,
+        "datum_radius": 16.29265925150182,
+        "datum_residual": 0.1044253978705143,
+        "radius": 16.284349237031297
+      },
+      {
+        "angle": 167.5,
+        "circle_residual": 0.2058636934823106,
+        "datum_radius": 16.402463566895232,
+        "datum_residual": 0.2142297132639257,
+        "radius": 16.394097547113617
+      },
+      {
+        "angle": 170.0,
+        "circle_residual": 0.08519222955587935,
+        "datum_radius": 16.27123735672028,
+        "datum_residual": 0.08300350308897464,
+        "radius": 16.273426083187186
+      },
+      {
+        "angle": 172.5,
+        "circle_residual": -0.023748263795386748,
+        "datum_radius": 16.162311515535063,
+        "datum_residual": -0.02592233809624389,
+        "radius": 16.16448558983592
+      },
+      {
+        "angle": 175.0,
+        "circle_residual": -0.10082021301194644,
+        "datum_radius": 16.085249932261988,
+        "datum_residual": -0.10298392136931867,
+        "radius": 16.08741364061936
+      },
+      {
+        "angle": 177.5,
+        "circle_residual": -0.14676975951729432,
+        "datum_radius": 16.039306565831325,
+        "datum_residual": -0.14892728779998166,
+        "radius": 16.041464094114012
+      },
+      {
+        "angle": 180.0,
+        "circle_residual": -0.16203767883747489,
+        "datum_radius": 16.0240407,
+        "datum_residual": -0.16419315363130593,
+        "radius": 16.02619617479383
+      },
+      {
+        "angle": 182.5,
+        "circle_residual": -0.14676975951729432,
+        "datum_radius": 16.039306565831325,
+        "datum_residual": -0.14892728779998166,
+        "radius": 16.041464094114012
+      },
+      {
+        "angle": 185.0,
+        "circle_residual": -0.10082021301194644,
+        "datum_radius": 16.085249932261988,
+        "datum_residual": -0.10298392136931867,
+        "radius": 16.08741364061936
+      },
+      {
+        "angle": 187.5,
+        "circle_residual": -0.023748263795386748,
+        "datum_radius": 16.16231151553506,
+        "datum_residual": -0.025922338096247444,
+        "radius": 16.16448558983592
+      },
+      {
+        "angle": 190.0,
+        "circle_residual": 0.08519222955587935,
+        "datum_radius": 16.27123735672028,
+        "datum_residual": 0.08300350308897464,
+        "radius": 16.273426083187186
+      },
+      {
+        "angle": 192.5,
+        "circle_residual": 0.10457047457509105,
+        "datum_radius": 16.280394069061916,
+        "datum_residual": 0.09216021543061004,
+        "radius": 16.292804328206397
+      },
+      {
+        "angle": 195.0,
+        "circle_residual": -0.004499745395833088,
+        "datum_radius": 16.17140692807896,
+        "datum_residual": -0.01682692555234766,
+        "radius": 16.183734108235473
+      },
+      {
+        "angle": 197.5,
+        "circle_residual": -0.08166347243797034,
+        "datum_radius": 16.09430197679021,
+        "datum_residual": -0.09393187684109705,
+        "radius": 16.106570381193336
+      },
+      {
+        "angle": 200.0,
+        "circle_residual": -0.12766773648568375,
+        "datum_radius": 16.04833275427538,
+        "datum_residual": -0.13990109935592798,
+        "radius": 16.060566117145623
+      },
+      {
+        "angle": 202.5,
+        "circle_residual": -0.14295383794852157,
+        "datum_radius": 16.033058296264254,
+        "datum_residual": -0.1551755573670519,
+        "radius": 16.045280015682785
+      },
+      {
+        "angle": 205.0,
+        "circle_residual": -0.12766773898684747,
+        "datum_radius": 16.04833275177612,
+        "datum_residual": -0.13990110185518745,
+        "radius": 16.06056611464446
+      },
+      {
+        "angle": 207.5,
+        "circle_residual": -0.0816634774642111,
+        "datum_radius": 16.0943019717678,
+        "datum_residual": -0.09393188186350798,
+        "radius": 16.106570376167095
+      },
+      {
+        "angle": 210.0,
+        "circle_residual": -0.004499752995524631,
+        "datum_radius": 16.171406920485058,
+        "datum_residual": -0.01682693314624828,
+        "radius": 16.18373410063578
+      },
+      {
+        "angle": 212.5,
+        "circle_residual": 0.10457046432794925,
+        "datum_radius": 16.28039405882258,
+        "datum_residual": 0.09216020519127355,
+        "radius": 16.292804317959256
+      },
+      {
+        "angle": 215.0,
+        "circle_residual": 0.20328739940538654,
+        "datum_radius": 16.370778810757198,
+        "datum_residual": 0.18254495712589147,
+        "radius": 16.391521253036693
+      },
+      {
+        "angle": 217.5,
+        "circle_residual": 0.09355633214546799,
+        "datum_radius": 16.26118660128197,
+        "datum_residual": 0.07295274765066395,
+        "radius": 16.281790185776774
+      },
+      {
+        "angle": 220.0,
+        "circle_residual": 0.0159250769237147,
+        "datum_radius": 16.183653583545663,
+        "datum_residual": -0.004580270085643434,
+        "radius": 16.20415893055502
+      },
+      {
+        "angle": 222.5,
+        "circle_residual": -0.0303579223820023,
+        "datum_radius": 16.13742915247329,
+        "datum_residual": -0.05080470115801816,
+        "radius": 16.157875931249304
+      },
+      {
+        "angle": 225.0,
+        "circle_residual": -0.04573663997638633,
+        "datum_radius": 16.122069895681665,
+        "datum_residual": -0.06616395794964092,
+        "radius": 16.14249721365492
+      },
+      {
+        "angle": 227.5,
+        "circle_residual": -0.0303579223820023,
+        "datum_radius": 16.13742915247329,
+        "datum_residual": -0.05080470115801816,
+        "radius": 16.157875931249304
+      },
+      {
+        "angle": 230.0,
+        "circle_residual": 0.0159250769237147,
+        "datum_radius": 16.183653583545663,
+        "datum_residual": -0.004580270085643434,
+        "radius": 16.20415893055502
+      },
+      {
+        "angle": 232.5,
+        "circle_residual": 0.09355633214546799,
+        "datum_radius": 16.26118660128197,
+        "datum_residual": 0.07295274765066395,
+        "radius": 16.281790185776774
+      },
+      {
+        "angle": 235.0,
+        "circle_residual": 0.20328739940538654,
+        "datum_radius": 16.370778810757198,
+        "datum_residual": 0.18254495712589147,
+        "radius": 16.391521253036693
+      },
+      {
+        "angle": 237.5,
+        "circle_residual": 0.08729861499669056,
+        "datum_radius": 16.249615691908904,
+        "datum_residual": 0.06138183827759747,
+        "radius": 16.275532468627997
+      },
+      {
+        "angle": 240.0,
+        "circle_residual": -0.021655982860295353,
+        "datum_radius": 16.140834590801752,
+        "datum_residual": -0.04739926282955409,
+        "radius": 16.16657787077101
+      },
+      {
+        "angle": 242.5,
+        "circle_residual": -0.09873791153546208,
+        "datum_radius": 16.0638754055845,
+        "datum_residual": -0.12435844804680585,
+        "radius": 16.089495942095844
+      },
+      {
+        "angle": 245.0,
+        "circle_residual": -0.14469340906541106,
+        "datum_radius": 16.017993086512508,
+        "datum_residual": -0.17024076711879843,
+        "radius": 16.043540444565895
+      },
+      {
+        "angle": 247.5,
+        "circle_residual": -0.15996330806232706,
+        "datum_radius": 16.002747502945123,
+        "datum_residual": -0.18548635068618324,
+        "radius": 16.02827054556898
+      },
+      {
+        "angle": 250.0,
+        "circle_residual": -0.14469341597435914,
+        "datum_radius": 16.01799307961456,
+        "datum_residual": -0.1702407740167473,
+        "radius": 16.043540437656947
+      },
+      {
+        "angle": 252.5,
+        "circle_residual": -0.09873792541940674,
+        "datum_radius": 16.06387539172266,
+        "datum_residual": -0.12435846190864552,
+        "radius": 16.0894959282119
+      },
+      {
+        "angle": 255.0,
+        "circle_residual": -0.021656003852882577,
+        "datum_radius": 16.140834569842596,
+        "datum_residual": -0.04739928378871028,
+        "radius": 16.166577849778424
+      },
+      {
+        "angle": 257.5,
+        "circle_residual": 0.08729858669107315,
+        "datum_radius": 16.24961566364836,
+        "datum_residual": 0.06138181001705334,
+        "radius": 16.27553244032238
+      },
+      {
+        "angle": 260.0,
+        "circle_residual": 0.08990445944931125,
+        "datum_radius": 16.250992796359117,
+        "datum_residual": 0.06275894272781102,
+        "radius": 16.278138313080618
+      },
+      {
+        "angle": 262.5,
+        "circle_residual": -0.019067579358132747,
+        "datum_radius": 16.14220247994798,
+        "datum_residual": -0.046031373683327104,
+        "radius": 16.169166274273174
+      },
+      {
+        "angle": 265.0,
+        "circle_residual": -0.0961618459859892,
+        "datum_radius": 16.065236776160887,
+        "datum_residual": -0.12299707747041921,
+        "radius": 16.092072007645317
+      },
+      {
+        "angle": 267.5,
+        "circle_residual": -0.14212469791488402,
+        "datum_radius": 16.019350572147225,
+        "datum_residual": -0.1688832814840815,
+        "radius": 16.046109155716422
+      },
+      {
+        "angle": 270.0,
+        "circle_residual": -0.15739703830444896,
+        "datum_radius": 16.0041037,
+        "datum_residual": -0.1841301536313047,
+        "radius": 16.030836815326857
+      },
+      {
+        "angle": 272.5,
+        "circle_residual": -0.14212469791488402,
+        "datum_radius": 16.019350572147225,
+        "datum_residual": -0.1688832814840815,
+        "radius": 16.046109155716422
+      },
+      {
+        "angle": 275.0,
+        "circle_residual": -0.0961618459859892,
+        "datum_radius": 16.065236776160887,
+        "datum_residual": -0.12299707747041921,
+        "radius": 16.092072007645317
+      },
+      {
+        "angle": 277.5,
+        "circle_residual": -0.0190675793581363,
+        "datum_radius": 16.142202479947976,
+        "datum_residual": -0.046031373683330656,
+        "radius": 16.16916627427317
+      },
+      {
+        "angle": 280.0,
+        "circle_residual": 0.0899044594493077,
+        "datum_radius": 16.250992796359117,
+        "datum_residual": 0.06275894272781102,
+        "radius": 16.278138313080614
+      },
+      {
+        "angle": 282.5,
+        "circle_residual": 0.18816870126566343,
+        "datum_radius": 16.35216095701361,
+        "datum_residual": 0.16392710338230287,
+        "radius": 16.37640255489697
+      },
+      {
+        "angle": 285.0,
+        "circle_residual": 0.07853883911230142,
+        "datum_radius": 16.242693377328905,
+        "datum_residual": 0.054459523697598655,
+        "radius": 16.266772692743608
+      },
+      {
+        "angle": 287.5,
+        "circle_residual": 0.0009791818862794344,
+        "datum_radius": 16.165248529812533,
+        "datum_residual": -0.02298532381877294,
+        "radius": 16.189213035517586
+      },
+      {
+        "angle": 290.0,
+        "circle_residual": -0.04526113338841853,
+        "datum_radius": 16.119076662973022,
+        "datum_residual": -0.0691571906582844,
+        "radius": 16.142972720242888
+      },
+      {
+        "angle": 292.5,
+        "circle_residual": -0.06062567146625142,
+        "datum_radius": 16.103734868654236,
+        "datum_residual": -0.08449898497707053,
+        "radius": 16.127608182165055
+      },
+      {
+        "angle": 295.0,
+        "circle_residual": -0.04526114347411081,
+        "datum_radius": 16.119076652902258,
+        "datum_residual": -0.06915720072904818,
+        "radius": 16.142972710157196
+      },
+      {
+        "angle": 297.5,
+        "circle_residual": 0.0009791616184777752,
+        "datum_radius": 16.165248509574734,
+        "datum_residual": -0.022985344056571932,
+        "radius": 16.189213015249784
+      },
+      {
+        "angle": 300.0,
+        "circle_residual": 0.07853880846730021,
+        "datum_radius": 16.242693346729265,
+        "datum_residual": 0.0544594930979585,
+        "radius": 16.266772662098607
+      },
+      {
+        "angle": 302.5,
+        "circle_residual": 0.18816865994508092,
+        "datum_radius": 16.352160915754194,
+        "datum_residual": 0.16392706212288743,
+        "radius": 16.376402513576387
+      },
+      {
+        "angle": 305.0,
+        "circle_residual": 0.23698244847460614,
+        "datum_radius": 16.4075691862679,
+        "datum_residual": 0.219335332636593,
+        "radius": 16.425216302105913
+      },
+      {
+        "angle": 307.5,
+        "circle_residual": 0.12702582254031825,
+        "datum_radius": 16.297730696818352,
+        "datum_residual": 0.10949684318704556,
+        "radius": 16.315259676171625
+      },
+      {
+        "angle": 310.0,
+        "circle_residual": 0.0492349940836192,
+        "datum_radius": 16.220023446181003,
+        "datum_residual": 0.031789592549696266,
+        "radius": 16.237468847714926
+      },
+      {
+        "angle": 312.5,
+        "circle_residual": 0.0028568621399607252,
+        "datum_radius": 16.17369514251672,
+        "datum_residual": -0.014538711114585823,
+        "radius": 16.191090715771267
+      },
+      {
+        "angle": 315.0,
+        "circle_residual": -0.012553460063667643,
+        "datum_radius": 16.158301377035155,
+        "datum_residual": -0.029932476596151503,
+        "radius": 16.17568039356764
+      },
+      {
+        "angle": 317.5,
+        "circle_residual": 0.0028568791678225125,
+        "datum_radius": 16.173695159526293,
+        "datum_residual": -0.014538694105013406,
+        "radius": 16.19109073279913
+      },
+      {
+        "angle": 320.0,
+        "circle_residual": 0.04923502830212456,
+        "datum_radius": 16.220023480362745,
+        "datum_residual": 0.03178962673143815,
+        "radius": 16.23746888193343
+      },
+      {
+        "angle": 322.5,
+        "circle_residual": 0.12702587427883572,
+        "datum_radius": 16.29773074850128,
+        "datum_residual": 0.10949689486997372,
+        "radius": 16.315259727910142
+      },
+      {
+        "angle": 325.0,
+        "circle_residual": 0.2083798047020693,
+        "datum_radius": 16.38817470017066,
+        "datum_residual": 0.19994084653935218,
+        "radius": 16.396613658333376
+      },
+      {
+        "angle": 327.5,
+        "circle_residual": 0.06666299505991446,
+        "datum_radius": 16.246530828895683,
+        "datum_residual": 0.05829697526437627,
+        "radius": 16.25489684869122
+      },
+      {
+        "angle": 330.0,
+        "circle_residual": -0.042153460447604374,
+        "datum_radius": 16.137770378703323,
+        "datum_residual": -0.050463474927983754,
+        "radius": 16.146080393183702
+      },
+      {
+        "angle": 332.5,
+        "circle_residual": -0.11913765787360475,
+        "datum_radius": 16.060825803264812,
+        "datum_residual": -0.12740805036649405,
+        "radius": 16.0690961957577
+      },
+      {
+        "angle": 335.0,
+        "circle_residual": -0.1650348891085649,
+        "datum_radius": 16.01495219427419,
+        "datum_residual": -0.1732816593571158,
+        "radius": 16.02319896452274
+      },
+      {
+        "angle": 337.5,
+        "circle_residual": -0.1802854278395607,
+        "datum_radius": 15.999709504643077,
+        "datum_residual": -0.18852434898822956,
+        "radius": 16.007948425791746
+      },
+      {
+        "angle": 340.0,
+        "circle_residual": -0.16503489664966864,
+        "datum_radius": 16.01495218673697,
+        "datum_residual": -0.17328166689433644,
+        "radius": 16.023198956981638
+      },
+      {
+        "angle": 342.5,
+        "circle_residual": -0.1191376730278968,
+        "datum_radius": 16.06082578811832,
+        "datum_residual": -0.1274080655129879,
+        "radius": 16.06909618060341
+      },
+      {
+        "angle": 345.0,
+        "circle_residual": -0.042153483360962696,
+        "datum_radius": 16.137770355801756,
+        "datum_residual": -0.05046349782955062,
+        "radius": 16.146080370270344
+      },
+      {
+        "angle": 347.5,
+        "circle_residual": 0.0666629641643901,
+        "datum_radius": 16.246530798016064,
+        "datum_residual": 0.05829694438475741,
+        "radius": 16.254896817795697
+      },
+      {
+        "angle": 350.0,
+        "circle_residual": 0.19106228398369396,
+        "datum_radius": 16.38148486408191,
+        "datum_residual": 0.19325101045060222,
+        "radius": 16.379296137615
+      },
+      {
+        "angle": 352.5,
+        "circle_residual": 0.08141305628837969,
+        "datum_radius": 16.271820984220547,
+        "datum_residual": 0.08358713058924039,
+        "radius": 16.269646909919686
+      },
+      {
+        "angle": 355.0,
+        "circle_residual": 0.00383969996696365,
+        "datum_radius": 16.194237261955646,
+        "datum_residual": 0.006003408324339432,
+        "radius": 16.19207355359827
+      },
+      {
+        "angle": 357.5,
+        "circle_residual": -0.04240878057750663,
+        "datum_radius": 16.147982601336487,
+        "datum_residual": -0.040251252294819295,
+        "radius": 16.1458250730538
+      }
+    ],
+    "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+    "requested_datum": [
+      0.0,
+      0.0
+    ],
+    "revision": 4,
+    "state": "measured",
+    "usable_views": 11,
+    "z": 22.0
+  },
+  "revision_status": {
+    "current": 4,
+    "recorded": 4,
+    "state": "current-revision"
+  },
+  "setup": {
+    "calibration": {
+      "bottom_x": 263.0,
+      "bottom_y": 313.0,
+      "ruler_uncertainty": 0.06,
+      "scale_mm": 20.0,
+      "scale_px": 110.0,
+      "top_x": 258.0,
+      "top_y": 50.0
+    },
+    "captures": [
+      {
+        "angle": 0.0,
+        "image_hash": "a6290b043367db6641fd98d232dd63de82e378eff7d482b125ccc2f1a0a9fb31",
+        "included": true,
+        "view": "5ae7b05423624636ba5cfcb73c04c8e4"
+      },
+      {
+        "angle": 22.5,
+        "image_hash": "78015d05ff318794781f5ceb25b487f49658ae72ad26146424340dd0229e6531",
+        "included": true,
+        "view": "c7abd0cba69b482b85c5ec7495e833f3"
+      },
+      {
+        "angle": 45.0,
+        "image_hash": "bf50e795ef6f308022cae29d39570ba2fbccc77bcf3585d391f655445e254a6c",
+        "included": true,
+        "view": "511571aa19124e56bad18c5894932aa7"
+      },
+      {
+        "angle": 67.5,
+        "image_hash": "7378beb795aa441d5266dcbe536f53faaf56531cd0deb07774caa563b0fea2df",
+        "included": true,
+        "view": "ae9a820328184341bd970d4c58f1ec5e"
+      },
+      {
+        "angle": 90.0,
+        "image_hash": "1f43bd1e15b3ae9f6bc7de18464cd657d88af5d0af526cba043c424950cf240c",
+        "included": true,
+        "view": "b5de4871d0ce4578b6e2d70370aa428c"
+      },
+      {
+        "angle": 112.5,
+        "image_hash": "3ce2208a2ee4e8683b5e0c48856f6284c0296673d23fc11cc5189466fa5b0022",
+        "included": true,
+        "view": "bdd0dabe6f0e4a188b40aeb7e20fb41e"
+      },
+      {
+        "angle": 135.0,
+        "image_hash": "d20be1e807623e7df86dddca84d851a9ad11df16ce980b5b8f3bb45509b27db0",
+        "included": true,
+        "view": "657ab9cce8c44249bf580ff1ccccad6f"
+      },
+      {
+        "angle": 157.5,
+        "image_hash": "1d0a256a477112a1935a3edca7a14814d92d9d0895ad73255fdf322ded1359ab",
+        "included": true,
+        "view": "8a88a09cb9af40f9a598217d63ab26d1"
+      },
+      {
+        "angle": 202.5,
+        "image_hash": "61e6ae17a69127c1f3040dc716857d128bef4fcb54f65b51bd9c06bd3938d4cc",
+        "included": true,
+        "view": "97424a7278994c849569ce08024aa3b5"
+      },
+      {
+        "angle": 247.5,
+        "image_hash": "3d1ba73dca1d70c0322a19f777fe92bedcec1680a581bdc81df9bd3c3ff76f2c",
+        "included": true,
+        "view": "225b50ff7a8249e4a541d7e9964b0242"
+      },
+      {
+        "angle": 337.5,
+        "image_hash": "cec04f3ecf949c5fa457f1c5979724b1701900f698319700bf8cfdaf5865923b",
+        "included": true,
+        "view": "b806a282e2c24759bc59b1eef796c2d8"
+      }
+    ],
+    "recipe": {
+      "ambiguity_px": 0.8,
+      "close_radius": 2,
+      "cutoff": 0.59,
+      "inset": 2,
+      "min_area": 36,
+      "min_span": 4
+    },
+    "reference_sha256": "37dbd1647616609c4eef18799525021a0103862a571f5f69a5bcecec04b90f26"
+  },
+  "summary": {
+    "id": "2346bd6859ad432191a377d5380b5a97",
+    "kind": "round",
+    "kind_label": "截面圆拟合",
+    "method": "rimbench-inspection-1",
+    "project_id": "e30893e4f2414a7cb45f9fe19b92362a",
+    "project_title": "复检对照 · 90° 渐变无缺测",
+    "revision": 4,
+    "state": "measured",
+    "title": "工卡43-19 原项目普通截面圆拟合 z22方向0 照常复核",
+    "when": "2026-12-03T09:31:13.009+00:00"
+  }
+}

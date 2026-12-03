@@ -1,0 +1,445 @@
+{
+  "package": "lower-loaded-return-T72",
+  "source_zip_hint": "fixtures/collar-materials/lower-loaded-return-T72.zip",
+  "certified_collar": "lower",
+  "fixture_return": "T72",
+  "orientation": {
+    "row": 8,
+    "gap_cells": 7,
+    "before": {
+      "deep_x": 10,
+      "mid_x": 17,
+      "deep_code": 25,
+      "mid_code": 113
+    },
+    "after": {
+      "deep_x": 42,
+      "mid_x": 49,
+      "deep_code": 25,
+      "mid_code": 113
+    },
+    "delta_cells": 32,
+    "wrap_width_cells": 120,
+    "both_marks_present": true,
+    "mapping": "after_native_x = (before_physical_x + delta) mod width"
+  },
+  "ruler": {
+    "marker_row": 5,
+    "marks_x": [
+      10,
+      90
+    ],
+    "mark_codes": [
+      26,
+      26
+    ],
+    "span_cells": 80,
+    "marked_real_span_mm": 20.0,
+    "mm_per_cell": 0.25,
+    "cells_per_mm": 4.0
+  },
+  "band": {
+    "reference_y": 18,
+    "card_region_inclusive_x": [
+      25,
+      52
+    ],
+    "json_region_half_open": [
+      25,
+      53
+    ],
+    "delta_threshold_codes": 20,
+    "limit_mm": 1.3
+  },
+  "certification": {
+    "support_values": [
+      255
+    ],
+    "missing_cell_count_in_window": 0,
+    "missing_runs": []
+  },
+  "cells": [
+    {
+      "pb": 25,
+      "xa": 57,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 26,
+      "xa": 58,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 27,
+      "xa": 59,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 28,
+      "xa": 60,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 29,
+      "xa": 61,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 30,
+      "xa": 62,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 31,
+      "xa": 63,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 32,
+      "xa": 64,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 33,
+      "xa": 65,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 34,
+      "xa": 66,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 35,
+      "xa": 67,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 36,
+      "xa": 68,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 37,
+      "xa": 69,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 38,
+      "xa": 70,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 39,
+      "xa": 71,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 40,
+      "xa": 72,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 41,
+      "xa": 73,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 42,
+      "xa": 74,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 43,
+      "xa": 75,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 44,
+      "xa": 76,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 45,
+      "xa": 77,
+      "before_code": 216,
+      "after_code": 180,
+      "delta_code": 36,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": true
+    },
+    {
+      "pb": 46,
+      "xa": 78,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 47,
+      "xa": 79,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 48,
+      "xa": 80,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 49,
+      "xa": 81,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 50,
+      "xa": 82,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 51,
+      "xa": 83,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    },
+    {
+      "pb": 52,
+      "xa": 84,
+      "before_code": 216,
+      "after_code": 216,
+      "delta_code": 0,
+      "support_code": 255,
+      "certified": true,
+      "new_scrape": false
+    }
+  ],
+  "scrape_runs": [
+    {
+      "start_pb": 28,
+      "end_pb": 45,
+      "after_cols": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "cells": 18,
+      "length_mm": 4.5,
+      "min_delta_code": 36,
+      "max_after_darkening_codes": 36
+    }
+  ],
+  "certified_clean_runs": [
+    {
+      "start_pb": 25,
+      "end_pb": 27,
+      "cells": 3
+    },
+    {
+      "start_pb": 46,
+      "end_pb": 52,
+      "cells": 7
+    }
+  ],
+  "datum_patch_alignment_check": [
+    {
+      "pb": 10,
+      "xa": 42,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 11,
+      "xa": 43,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 12,
+      "xa": 44,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 13,
+      "xa": 45,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 14,
+      "xa": 46,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 15,
+      "xa": 47,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 16,
+      "xa": 48,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 17,
+      "xa": 49,
+      "before_code": 164,
+      "after_code": 164
+    },
+    {
+      "pb": 18,
+      "xa": 50,
+      "before_code": 164,
+      "after_code": 164
+    }
+  ],
+  "longest_certified_scrape_mm": 4.5,
+  "longest_possible_scrape_mm": 4.5,
+  "verdict": "reject",
+  "verdict_reason": "共同有证格内最长连续新擦印 4.50 mm （物理 x 28–45，18 原格）超过 1.30 mm，按工卡退件。"
+}
